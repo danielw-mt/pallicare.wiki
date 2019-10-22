@@ -1,4 +1,4 @@
-# Project name
+# Project Palliative-Care 
 ## Team picture and logo
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
