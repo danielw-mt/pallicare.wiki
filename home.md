@@ -10,12 +10,12 @@ Here goes the description!
 ## Team info
 | First name | Last name |  ECTS splitting  |  FAU ID  | email | Team role |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Daniel| Wagner| 10 ECTS| me72ruxu | dan.wagner@fau.de| cell |
-| Simon | Böhling|  10 ECTS| fi34pedi | simon.boehling@fau.de | cell |
-| Insa| Suchantke|  5+5 ECTS (ResearchLab) | fe54joqo| insa.suchantke@fau.de | cell |
-| Ulla| Sternemann|  5+5 ECTS (ResearchLab) | ja39baku| ulla.sternemann@fau.de | cell |
-| Patrick| Höfner |  10 ECTS (Projekt) | ud74ifyg | patrick.hoefner@fau.de | cell |
-| Klaus| Schmidt|  10 ECTS (Projekt)| wu62lanu| klaus.schmidt@fau.de | cell |
+| Daniel| Wagner| 10 ECTS| 00000278538| dan.wagner@fau.de| cell |
+| Simon | Böhling|  10 ECTS (Wahlpflicht B8) | 00000309902| simon.boehling@fau.de | cell |
+| Insa| Suchantke|  5+5 ECTS (ResearchLab) | 00000191549| insa.suchantke@fau.de | cell |
+| Ulla| Sternemann|  5+5 ECTS (ResearchLab) | 00000214054| ulla.sternemann@fau.de | cell |
+| Patrick| Höfner |  10 ECTS (Projekt) | 00000358642| patrick.hoefner@fau.de | cell |
+| Klaus| Schmidt|  10 ECTS (Projekt)| 00000359780| klaus.schmidt@fau.de | cell |
 
 ## Project content
 ### Presentations
