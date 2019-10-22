@@ -14,8 +14,8 @@ Here goes the description!
 | Simon | Böhling|  10 ECTS| fi34pedi | simon.boehling@fau.de | cell |
 | Insa| Suchantke|  5+5 ECTS (ResearchLab) | fe54joqo| insa.suchantke@fau.de | cell |
 | Ulla| Sternemann|  5+5 ECTS (ResearchLab) | ja39baku| ulla.sternemann@fau.de | cell |
-| Patrick| Höfner |  10 ECTS| ud74ifyg | patrick.hoefner@fau.de | cell |
-| Klaus| Schmidt|  10 ECTS| wu62lanu| klaus.schmidt@fau.de | cell |
+| Patrick| Höfner |  10 ECTS (Projekt) | ud74ifyg | patrick.hoefner@fau.de | cell |
+| Klaus| Schmidt|  10 ECTS (Projekt)| wu62lanu| klaus.schmidt@fau.de | cell |
 
 ## Project content
 ### Presentations
