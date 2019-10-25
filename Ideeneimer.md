@@ -1,3 +1,4 @@
+* Symptome werden auf Station in einen Windows Laptop eingetragen
 * "Mir geht es so wie gestern" Knopf
 * Angehörige haben viel bessere Einschätzung der Symptome. Vollmacht über Patientendaten ist problematisch => Verwandte sollten App als Weiterbildungsangebot auf ihrem Handy nutzen können
 * <65 jährige haben meistens Handies
