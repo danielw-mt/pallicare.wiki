@@ -1,0 +1,8 @@
+* "Mir geht es so wie gestern" Knopf
+* Angehörige haben viel bessere Einschätzung der Symptome. Vollmacht über Patientendaten ist problematisch => Verwandte sollten App als Weiterbildungsangebot auf ihrem Handy nutzen können
+* <65 jährige haben meistens Handies
+* Schwere der Symptome sollte als Gradient aus Farben auswählbar sein
+* Auswahl zwischen Wischfunktion und Button-Interface in den Einstellungen
+   - Wischfunktion: Möglichst wenig Inhalte pro Seite. Durch Wischen Geste kann man von Symptom zu Symptom kommen
+* Bei Übelkeit ist der Zeitraum der Übelkeit wichtig anzugeben
+* Kontext zu Symptomen sollten nachsehbar sein. ("Was bedeutet dunkelrot?")
