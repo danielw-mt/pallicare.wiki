@@ -17,7 +17,7 @@ Here goes the description!
 | Patrick| Höfner |  10 ECTS (Projekt) | 00000358642| patrick.hoefner@fau.de | Wiki Master|
 | Klaus| Schmidt|  10 ECTS (Projekt)| 00000359780| klaus.schmidt@fau.de | Git Master|
 
-https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/4
+https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/42
 
 ## Project content
 ### Presentations
