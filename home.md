@@ -2,7 +2,7 @@
 ## Team picture and logo
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
-| cell | cell | cell |
+| PalliCare| cell | cell |
 
 ## Project description
 Here goes the description!
