@@ -5,7 +5,12 @@
 | cell | cell | cell |
 
 ## Project description
-Here goes the description!
+Palliative care aims to improve the quality of life of patients with life-threatening diseases and their families through the prevention and treatment of pain and physical and psychosocial problems [1]. There is a high number of patients who receive palliative care, either in hospitals, hospices or at home. Many of the patients prefer staying in their familiar environment and therefore get palliative treatment at home. However, staying at home is often associated with risks, especially if patients are alone without somebody to help them during their daily life or in case of emergency.
+To overcome these problems, we want to develop a system that helps to monitor the health state of palliative care patients. The patient uses a mobile app to collect biometric and psychometric parameters. Collecting all these data should be as easy and effortless as possible for the patients. The entered data is then analyzed with modern AI techniques and the app displays information about the patient’s health state and informs the patient if any parameters are in untypical ranges. Furthermore, doctors are able to see and enter data about their patients’ health state. Additionally, our system incorporates functionalities to send alerts to the patient’s next of kin or even to the hospital in case of emergencies.
+Our system aims to increase the safety and also the feeling of safety of palliative care patients at home.
+
+[1] https://www.who.int/cancer/palliative/definition/en/
+
 
 ## Team info
 | First name | Last name |  ECTS splitting  |  FAU ID  | email | Team role |
