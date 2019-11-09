@@ -4,6 +4,7 @@
   * which biometric parameters are / should be measured (BP, heart rate, body weight, body water, oxygen saturation)
   * how often / when should they measure biometric parameters (and maybe more accurate, which parameter when)
   * legal question: How can we interpret patient data? 
+  * Medical Devices in Hospital: wifi or Bluetooth, what is allowed and possible?
 
 
 * doctor: what kind of data is entered by the doctor / what kind of data should he be able to enter
