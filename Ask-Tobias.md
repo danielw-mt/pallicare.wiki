@@ -5,6 +5,7 @@
   * how often / when should they measure biometric parameters (and maybe more accurate, which parameter when)
   * legal question: How can we interpret patient data? 
 
+
 * doctor: what kind of data is entered by the doctor / what kind of data should he be able to enter
 
 * doctor: which frontend? Android phone / tablet, Web / Desktop App 
