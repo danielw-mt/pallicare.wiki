@@ -1,9 +1,9 @@
 * patients in **home setting**: 
-  * how often should they do the midos questionnaire
+  * how often should they do the midos questionnaire --> patient meets with doctor & decide how often midos is used per day
   * when (mornings, evenings, ...) should they to it
   * which biometric parameters are / should be measured (BP, heart rate, body weight, body water, oxygen saturation)
   * how often / when should they measure biometric parameters (and maybe more accurate, which parameter when)
-
+  * legal question: How can we interpret patient data? 
 
 * doctor: what kind of data is entered by the doctor / what kind of data should he be able to enter
 
