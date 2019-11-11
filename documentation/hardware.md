@@ -1,3 +1,4 @@
-- Item 1
-- Item 2
- -Item 3
+- Raspberry Pi (Server)
+- Android-Devices (patient Client)
+- Medical Devices
+- PC (doctors Client)
