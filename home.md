@@ -16,9 +16,8 @@ Our system aims to increase the safety and also the feeling of safety of palliat
 | First name | Last name |  ECTS splitting  |  FAU ID  | email | Team role |
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | Daniel| Wagner| 10 ECTS (Wahlpflicht B8)| 00000278538| dan.wagner@fau.de| Communication Master |
-| Simon | Böhling|  10 ECTS (Wahlpflicht B8) | 00000309902| simon.boehling@fau.de | Scrumboard Master|
 | Insa| Suchantke|  5+5 ECTS (ResearchLab) | 00000191549| insa.suchantke@fau.de | Organisation Master|
-| Ulla| Sternemann|  5+5 ECTS (ResearchLab) | 00000214054| ulla.sternemann@fau.de | --- |
+| Ulla| Sternemann|  5+5 ECTS (ResearchLab) | 00000214054| ulla.sternemann@fau.de | Scrumboard Master |
 | Patrick| Höfner |  10 ECTS (Projekt) | 00000358642| patrick.hoefner@fau.de | Wiki Master|
 | Klaus| Schmidt|  10 ECTS (Projekt)| 00000359780| klaus.schmidt@fau.de | Git Master|
 
