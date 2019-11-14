@@ -9,14 +9,13 @@ There are a few ways:
 
 If you have any questions or feel uncertain please ask me anytime before messing up. If you feel like you did something unwanted please DONT PUSH even if it is you own branch and ask me.
 
-**There are two git strategies. Branching and Rebasing.  **
+**There are two git strategies. Branching and Rebasing.**  
 ![GitRebase](uploads/c6617140728aa8060e031d75de5ad8fe/GitRebase.png)  
 At the bottom of the image you can see the branching strategy. The visualization is chaotic and the main problem is that in the master branch you just have the commit message "merge branch ...".  Regardless of the feature branch had 2 or 100 commits all are squashed together and you just see this one commit when merging.
 Way better (in my opinion) is rebasing. You can see this in the upper part of the image. The commit stream is linear and all commit messages from the feature branch are integrated into the master branch.
 More about rebasing is [here](https://git-scm.com/book/de/v1/Git-Branching-Rebasing).
 
 *How to rebase?*
-
 * git checkout development
 * git pull
 * git checkout featurebranch
@@ -32,6 +31,6 @@ Now it might happen to you (the same like it the merging strategy) that you have
 In GitKraken you can replace the three steps:
 * git checkout featurebranch
 * pit pull
-* git rebase development 
+* git rebase development   
 by checking out featurebranch with a doubleclick, pulling it (icon on the top) and then drag and drop the local featurebranch on the local development branch. Now you get different options and you want to choose: "Rebase Test onto Master"  
 ![GitRebase2](uploads/6dd40937791d0e0cf77a42de18f29aed/GitRebase2.png)
