@@ -1,9 +1,9 @@
 Functions that aren't in gitlab text editor:
 
 # Headers
-`# This is an <h1> tag` <p>
-`## This is an <h2> tag`<p> 
-`###### This is an <h6> tag`<p>
+* `# This is an <h1> tag`
+* `## This is an <h2> tag`
+* `###### This is an <h6> tag`
 
 
 # Emphasis
