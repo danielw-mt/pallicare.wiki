@@ -14,5 +14,5 @@
   * how often should they do the midos questionnaire?  
   --> patient meets with doctor & decide how often midos is used per day -> abhängig vom Patient, wenn oft Änderung, dann öfter, sonst seltener, dynamisch angepasst
   * which biometric parameters are / should be measured?  
-  --> BP, heart heart rate (BP und heart rate geht meistens mit einem device), body weight, body water (geht auch mit einem device), oxygene saturation wäre interessant, aber wahrscheinlich im home setting keine passenden Geräte bzw. wird eigentlich nicht gemacht
+  --> BP, heart heart rate (BP und heart rate geht meistens mit einem device), body weight, body water (geht auch mit einem device), oxygene saturation wäre interessant, aber wahrscheinlich im home setting keine passenden Geräte bzw. wird eigentlich nicht gemacht (oxygene manuell eintragen)
 
