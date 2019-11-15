@@ -1,1 +1,0 @@
-# Overview of the components used by open scale
