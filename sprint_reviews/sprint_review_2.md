@@ -11,14 +11,16 @@
 ## Documentation
 **Our Presentation**
 
-* Overview
+* **Overview**
   * Offline access possible -> system should be able to collect data
   * don’t need security when offline
   * Local storage for patient when he is offline and which is synchronized (every day?) —> Adding **Synchronisation**
   * Patient – App: JavaScript; Wifi or Bluetooth
   * Commands for application for voice
   * Asking Tobi: Medical Devices in Hospital: Wifi or Bluetooth, what is allowed and possible?
-* MockUp
+
+
+* **MockUp**
   * Data Input: Biometric Data and Psychometric Data
     * Wifi or Bluetooth
     * Showing: system disconnected / low battery
