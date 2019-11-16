@@ -18,9 +18,9 @@
   * Patient – App: JavaScript; Wifi or Bluetooth
   * Commands for application for voice
   * Asking Tobi: Medical Devices in Hospital: Wifi or Bluetooth, what is allowed and possible?
-
-
 * **MockUp**
+
+
   * Data Input: Biometric Data and Psychometric Data
     * Wifi or Bluetooth
     * Showing: system disconnected / low battery
