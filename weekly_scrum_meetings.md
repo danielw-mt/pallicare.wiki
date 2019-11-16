@@ -50,7 +50,7 @@ protocolls of the weekly-scrum-meetings
   * At first please no Management-Interface
 * ER- / Class- / Use-Case- / Diagram + Use-Case-Description
 
-**-2019-11-07** 
+**2019-11-07** 
 **Our Presentation**
 
 * **Overview**
