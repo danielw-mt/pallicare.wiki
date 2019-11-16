@@ -11,3 +11,8 @@ We pretty much used the same folder hierarchy as open scale. In the following an
    * ### Database
    * ### Datatypes
    * ### Utils
+* ## GUI
+    This folder is containing all the logic for the screens of the app. This includes activities and fragments. The settings screens are implemented as Androidx preference fragments
+     * ### Main Activity
+     * ### Preferences
+          * **BluetoothPreferences**<br> This PreferenceFragment allows scanning for the scale and saves the scale that is selected. Other options are 
