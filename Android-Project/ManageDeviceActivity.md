@@ -1,6 +1,9 @@
 ## Description
 This Activity is used for discovering Bluetooth Devices and saving the selected device to be used in the App.
 
+## External libraries used
+* [BLESSED](https://github.com/weliem/blessed-android)
+
 ## Development History:
 * [Issue 87](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/87) <br> A button to start the bluetooth scan was added. When starting a new BLE scan the Hashmap containing all the found devices is cleared. A new central (Welie Blessed library) object is created and a scan is started. During the creation of the central object the callback method bluetoothCentralCallback is passed as an argument. This callback calls the onDeviceFound method that populates the HashMap and ensure no device is added twice. This is done by comparing the address of the found device and the adresses of the already contained devices in the hashmap. If a device is not already in the hashmap the BluetoothFactory converts the scanned device into the class used for later interaction. If the scanned device name is not recognized by the BluetoothFactory null is saved as a value in the hash map.<br>
 
