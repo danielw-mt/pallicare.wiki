@@ -1,0 +1,1 @@
+This Activity is used for discovering Bluetooth Devices and saving the selected device to be used in the App.
