@@ -37,10 +37,12 @@
   * Issues are in correct state
   * Makes sure that people edit issues 
   * Writes down issues during meetings
+
 * Communication master
   * Talk with Tobi for meetings
   * Communication of Project Owner with Team
   * Description of group what we are working on
+
 * Issues:
   * Roles
   * Name -> Next week thursday
