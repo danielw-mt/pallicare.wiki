@@ -34,7 +34,7 @@ documentation for meetings with Tobias
   * Biometric data: drinking (volume of fluid) (manually), how often goes to toilette (frequency of stools), how mobile a patient is (backlog)
   * ECOG: 0 to 5 (dead) stages, describes how mobile a Patient ist (nr. 3: more than 50 % in bed than outside) https://www.kompetenznetz-leukaemie.de/content/aerzte/scores/performance_status/
 
- 
+ ![image](uploads/4c5bc9c29bf02bb66a2a9829ba1ac943/image.png)
 
   * **No yesterday option** (depends on patient) --> Algo decides by itself
   * Reminding Patient (call or ringing sound)
