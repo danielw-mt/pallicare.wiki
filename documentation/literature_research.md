@@ -30,7 +30,7 @@
 * Großer lesbarer Text und große Tasten erleichtern die Verwendung des Telefons
 * Enthält einen vereinfachten SMS-Editor, eine große Kontaktliste und eine Sammlung von touch-optimierten Apps (Kamera, Galerie, Wecker und eine Taschenlampe)
 * Andere Anwendungen wie Maps oder Skype können auch aus dem Koala-Menü gestartet werden
-* Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [4]
+* Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [3]
 
 
 **Medisafe Alarm**
