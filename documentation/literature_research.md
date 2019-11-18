@@ -24,7 +24,6 @@
 * Leicht verständliche Icons
 * SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
 * Sprachausgabe der gespeicherten Nachrichten & gedrückten Zifferntasten [1]
-![Swiss_Voice](uploads/bf16e049e42ac0dc4341c363ac1f32f0/Swiss_Voice.png) width="48"
 <img src="uploads/bf16e049e42ac0dc4341c363ac1f32f0/Swiss_Voice.png" height="120">
 
 
