@@ -28,3 +28,10 @@
  * SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
 * Sprachausgabe der gespeicherten Nachrichten & gedrückten Zifferntasten [1]
 ![Swiss_Voice](uploads/3ced3f06fcf1926b1a45cbdcb16a2307/Swiss_Voice.png)
+
+
+**Baloodo (Tablet)**
+* hilft dabei, ganz einfach mit den Familienmitgliedern in Kontakt zu bleiben, indem Smartphones und Tablets der Familie miteinander vernetzt werden
+* Außerdem werden verschiedenste Anwendungen einfach zugänglich gemacht und die Bedienung des Smartphones erleichtert
+* In der App können Anrufe, Nachrichten und Bilder einfach miteinander geteilt werden [2]
+{{image.png}}
