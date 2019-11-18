@@ -44,3 +44,7 @@
 * Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
 * Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [5]
 
+**Tägliche Senioren Fitness Übung**
+* tägliche Routineübungen, die jeder einfach zuhause nachmachen kann [2]
+
+
