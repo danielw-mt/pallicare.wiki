@@ -1,9 +1,9 @@
 # Project Palliative-Care 
 ## Team picture and logo
-![Group_Photo](uploads/8740fe81ac824ce7d1147b66872a75f4/Group_Photo.JPG)
+
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
-| cell | cell | cell |
+| ![Group_Photo](uploads/8740fe81ac824ce7d1147b66872a75f4/Group_Photo.JPG) | cell | cell |
 
 ## Project description
 Palliative care aims to improve the quality of life of patients with life-threatening diseases and their families through the prevention and treatment of pain and physical as well as psychosocial problems [1]. There is a increasing number of patients with palliative care needs due to both aging society as well as intensified causal therapy options. However, the available resources for specialized palliative care services is decreasing due to shortage of qualified personnel, aging population, and rising health care costs. Most patients who receive palliative treatment prefer to live and die at home and in ambulatory care rather than staying in a hospital or a hospice. However, staying at home is often associated with risks, especially if patients live alone or in rural areas without somebody to help them during their daily life or in case of emergency.  
