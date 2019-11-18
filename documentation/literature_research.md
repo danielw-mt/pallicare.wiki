@@ -16,22 +16,31 @@
 * Medisafe App mit **HealthKit App**: synchronisiert Messungen mit der **HealthKit** App: Blutzucker, Blutdruck, Gewicht, Puls und Temperatur
 
 **SwissVoice C50s**
-* bedienerfreundliches Smartphones und eine komfortable Ladebasis
-* Klarer und lauter Hörton und extra laute Klingeltöne  **Einstellung der Lautstärke (bis auf 35dB) und Klingelton (bis auf 90dB) & Freisprechfunktion**
+* Klarer und lauter Hörton und extra laute Klingeltöne 🡪 **Einstellung der Lautstärke (bis auf 35dB) und Klingelton (bis auf 90dB) & Freisprechfunktion**
 * Audio-Boost-Taste (kompatibel mit Hörgeräten)
 * einfaches Menü ermöglicht eine einfache Bedienung & leichtes Lesen
 * Alle Nachrichten und Fotos an gleichen Stelle
-* Spezielle Senior-Funktionen, um alle Bedürfnisse zu erfüllen  wie die SOS-Taste auf der Rückseite des Telefons und der Ladebasis, um im Notfall mit einem einzigen Klick hinterlegte Personen zu benachrichtigen
 * Einfaches Menü mit 3 Direktwahltasten
 * Leicht verständliche Icons
-* Auswahl der Funktionen durch langen Tastendruck mit Vibration 🡪 um Fehler zu vermeiden
- * SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
+* SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
 * Sprachausgabe der gespeicherten Nachrichten & gedrückten Zifferntasten [1]
-![Swiss_Voice](uploads/3ced3f06fcf1926b1a45cbdcb16a2307/Swiss_Voice.png)
 
 
-**Baloodo (Tablet)**
-* hilft dabei, ganz einfach mit den Familienmitgliedern in Kontakt zu bleiben, indem Smartphones und Tablets der Familie miteinander vernetzt werden
-* Außerdem werden verschiedenste Anwendungen einfach zugänglich gemacht und die Bedienung des Smartphones erleichtert
-* In der App können Anrufe, Nachrichten und Bilder einfach miteinander geteilt werden [2]
-{{image.png}}
+**Koala Phone Launcher Free**
+* Großer lesbarer Text und große Tasten erleichtern die Verwendung des Telefons
+* Enthält einen vereinfachten SMS-Editor, eine große Kontaktliste und eine Sammlung von touch-optimierten Apps (Kamera, Galerie, Wecker und eine Taschenlampe)
+* Andere Anwendungen wie Maps oder Skype können auch aus dem Koala-Menü gestartet werden
+* Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [4]
+
+
+**Medisafe Alarm**
+* Unterstützt dabei, rechtzeitig die notwendigen Tabletten und Pillen einzunehmen
+* Erinnert an Einnahme, das Auffüllen und die Dosierung der Medikamente erinnert [2]
+* Einfach bedienbare und kostenlose App
+* ebenfalls für komplexe Krankheiten wie Krebs
+* Enthält, wenn Messungen und synchronisiert diese mit der **HealthKit** App: Blutzucker, Blutdruck, Gewicht, Puls und Temperatur
+* Über 20 verschiedene Messungen wie Blutdruck oder Gewicht erfassen
+* Einfach bedienbare Erinnerungsfunktion mit unterschiedlichen Erinnerungstönen
+* Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
+* Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [5]
+
