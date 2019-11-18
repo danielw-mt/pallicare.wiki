@@ -54,3 +54,8 @@
 * schnelle und sehr exakt Ortung [2]
 
 
+**Lumosity**
+* Intensives Gehirntraining
+* Trainieren von Erinnerungsvermögen [2]
+* Verschiedene Workout-Modi bieten für jeden das richtige Level [7]
+
