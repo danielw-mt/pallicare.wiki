@@ -1,5 +1,6 @@
 # Project Palliative-Care 
 ## Team picture and logo
+![Group_Photo](uploads/8740fe81ac824ce7d1147b66872a75f4/Group_Photo.JPG)
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
 | cell | cell | cell |
