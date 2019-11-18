@@ -31,7 +31,7 @@
 * Enthält einen vereinfachten SMS-Editor, eine große Kontaktliste und eine Sammlung von touch-optimierten Apps (Kamera, Galerie, Wecker und eine Taschenlampe)
 * Andere Anwendungen wie Maps oder Skype können auch aus dem Koala-Menü gestartet werden
 * Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [3]
-
+![Koala_Phone](uploads/9bdee4f2dc438377e17cf607a94ac16e/Koala_Phone.png)
 
 **Medisafe Alarm**
 * Unterstützt dabei, rechtzeitig die notwendigen Tabletten und Pillen einzunehmen
