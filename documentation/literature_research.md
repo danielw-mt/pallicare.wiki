@@ -57,5 +57,13 @@
 **Lumosity**
 * Intensives Gehirntraining
 * Trainieren von Erinnerungsvermögen [2]
-* Verschiedene Workout-Modi bieten für jeden das richtige Level [6]
+* Verschiedene Workout-Modi bieten für jeden das richtige Level [5]
+
+
+**Literaturverzeichnis**
+[1] Swissvoice. CS50s. https://www.swissvoice.net/de/produkt/c50s-0 (Stand 09.11.2019).
+[2] Radio Regenbogen. Smartphone im Alter: Diese 10 Apps sollten Rentner und Senioren unbedingt kennen!. https://www.regenbogen.de/ratgeber/technik/20190206/die-top-10-senioren-apps-fuers-smartphone (Stand 09.11.2019).
+[3] Aptoide. Koala Phone Launcher Free. https://tomas-slavicek-koala-phone.de.aptoide.com/ (Stand 09.11.2019).
+[4] Apple Inc. App Store-Vorschau. Medisafe Pille Erinnerung. Arzneimittel korrekt einnehmen. MediSafe Inc. https://apps.apple.com/de/app/arznei-medikamente-alarm/id573916946 (Stand 09.11.2019).
+[5] Updated. Powered by Otto. Diese Apps für Senioren erleichtern den Alltag. https://www.otto.de/updated/ratgeber/diese-apps-fuer-senioren-erleichtern-den-alltag-73306/ (Stand 09.11.2019).
 
