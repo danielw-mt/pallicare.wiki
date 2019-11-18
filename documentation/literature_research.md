@@ -43,6 +43,7 @@
 * Einfach bedienbare Erinnerungsfunktion mit unterschiedlichen Erinnerungstönen
 * Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
 * Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [4]
+![Medisafe_Alarm](uploads/86259ac4bf1b5772bb096c6c0e3564e0/Medisafe_Alarm.png)
 
 **Tägliche Senioren Fitness Übung**
 * tägliche Routineübungen, die jeder einfach zuhause nachmachen kann [2]
@@ -59,7 +60,7 @@
 * Intensives Gehirntraining
 * Trainieren von Erinnerungsvermögen [2]
 * Verschiedene Workout-Modi bieten für jeden das richtige Level [5]
-
+![Lumosity](uploads/0e0aec917499f57d8bb114a8b4359663/Lumosity.jpg)
 
 **Literaturverzeichnis**
 [1] Swissvoice. CS50s. https://www.swissvoice.net/de/produkt/c50s-0 (Stand 09.11.2019).
