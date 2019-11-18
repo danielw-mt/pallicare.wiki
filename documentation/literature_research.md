@@ -3,70 +3,71 @@
 **Apps for older people**
 
 
-**Zusammenfassung**
-* Lautstärke von Audio und Klingelton einstellbar 🡪 Schwerhörige 
-* Einfaches Menü mit guter Lesbarkeit
-* Immer gleiches Layout zum besseren Verständnis & Übersichtlichkeit
-* Leicht verständliche & große Icons 
-* Schrift groß und Text verständlich
-* Große Tasten
-* Auswahl der Funktionen durch langen Tastendruck mit Vibration 🡪 um Fehler zu vermeiden
-* Benachrichtigungen groß und gut sichtbar
-* Einfach bedienbare Erinnerungsfunktion
-* Medisafe App mit **HealthKit App**: synchronisiert Messungen mit der **HealthKit** App: Blutzucker, Blutdruck, Gewicht, Puls und Temperatur
+**Summary**
+* Volume of audio and ring tone adjustable 🡪 Hard of hearing 
+* Simple menu with good legibility
+* Always the same layout for better understanding and clarity
+* Easy to understand & large icons 
+* Large font and understandable text
+* Large keys
+* Selection of functions by long keystroke with vibration 🡪 to avoid errors
+* Notifications large and clearly visible
+* Easy to use reminder function
+* Medisafe App with **HealthKit App**: synchronizes measurements with the **HealthKit** App: blood sugar, blood pressure, weight, pulse and temperature
+
 
 **SwissVoice C50s**
-* Klarer und lauter Hörton und extra laute Klingeltöne 🡪 **Einstellung der Lautstärke (bis auf 35dB) und Klingelton (bis auf 90dB) & Freisprechfunktion**
-* Audio-Boost-Taste (kompatibel mit Hörgeräten)
-* einfaches Menü ermöglicht eine einfache Bedienung & leichtes Lesen
-* Alle Nachrichten und Fotos an gleichen Stelle
-* Einfaches Menü mit 3 Direktwahltasten
-* Leicht verständliche Icons
-* SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
-* Sprachausgabe der gespeicherten Nachrichten & gedrückten Zifferntasten [1]
+* Clear and loud audible tone and extra loud ringtones 🡪 ** Adjust volume (up to 35dB) and ringtone (up to 90dB) & speakerphone**
+* Audio boost button (compatible with hearing aids)
+* simple menu allows easy operation & easy reading
+* All news and photos in the same place
+* Simple menu with 3 direct buttons
+* Easy to understand icons
+* SOS key: notification of up to 5 persons via voice call, SMS, geolocalisation
+* Voice output of stored messages & pressed number keys [1]
 <img src="uploads/bf16e049e42ac0dc4341c363ac1f32f0/Swiss_Voice.png" height="150">
 
 
 **Koala Phone Launcher Free**
-* Großer lesbarer Text und große Tasten erleichtern die Verwendung des Telefons
-* Enthält einen vereinfachten SMS-Editor, eine große Kontaktliste und eine Sammlung von touch-optimierten Apps (Kamera, Galerie, Wecker und eine Taschenlampe)
-* Andere Anwendungen wie Maps oder Skype können auch aus dem Koala-Menü gestartet werden
-* Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [3]
+* Large readable text and large keys make the phone easy to use
+* Includes a simplified SMS editor, a large contact list and a collection of touch-optimized apps (camera, gallery, alarm clock and flashlight)
+* Other applications like Maps or Skype can also be started from the Koala menu
+* Received messages and missed calls have large and clearly visible notifications [3]
 <img src="uploads/9bdee4f2dc438377e17cf607a94ac16e/Koala_Phone.png" height="150">
 
 **Medisafe Alarm**
-* Unterstützt dabei, rechtzeitig die notwendigen Tabletten und Pillen einzunehmen
-* Erinnert an Einnahme, das Auffüllen und die Dosierung der Medikamente erinnert [2]
-* Einfach bedienbare und kostenlose App
-* ebenfalls für komplexe Krankheiten wie Krebs
-* Enthält, wenn Messungen und synchronisiert diese mit der **HealthKit** App: Blutzucker, Blutdruck, Gewicht, Puls und Temperatur
-* Über 20 verschiedene Messungen wie Blutdruck oder Gewicht erfassen
-* Einfach bedienbare Erinnerungsfunktion mit unterschiedlichen Erinnerungstönen
-* Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
-* Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [4]
+* Supports in taking the necessary pills and medication in good time
+* Reminds of taking, replenishing and dosing the medication reminds [2]
+* Easy to use and free app
+* also for complex diseases such as cancer
+* Contains when measurements are taken and synchronizes them with the **HealthKit** App: blood sugar, blood pressure, weight, pulse and temperature
+* Over 20 different measurements such as blood pressure or weight can be recorded
+* Easy to use reminder function with different reminder tones
+* Income reports to send as PDF to doctor or nurse
+* Management of several accounts possible, for example those of family members [4]
 <img src="uploads/86259ac4bf1b5772bb096c6c0e3564e0/Medisafe_Alarm.png" height="150">
 
 **Tägliche Senioren Fitness Übung**
-* tägliche Routineübungen, die jeder einfach zuhause nachmachen kann [2]
+* Daily routine exercises that anyone can easily do at home [2]
 <img src="uploads/a0686f49c276b7b0ec031529e11a8ac5/Taegliche_Senioren_Fitness_Uebung.png" height="150">
 
 
 **Mein Notruf**
-* per Knopfdruck den Notdienst alarmieren, ohne sprechen zu müssen
-* Vorteil: Die Notrufzentrale weiß sofort, wer den Notruf abgesetzt hat, wo sich die Person befindet (GPS-Funktion des Smartphones, Voraussetzung: eingeschaltet) 🡪 mit Rückruf
-* schnelle und sehr exakt Ortung [2]
+* alarm the emergency service at the push of a button without having to speak
+* Advantage: The emergency call centre immediately knows who has made the emergency call, where the person is (GPS function of the smartphone, prerequisite: switched on) 🡪 with callback
+* fast and very accurate locating [2]
 
 
 **Lumosity**
-* Intensives Gehirntraining
-* Trainieren von Erinnerungsvermögen [2]
-* Verschiedene Workout-Modi bieten für jeden das richtige Level [5]
+* Intensive brain training
+* Training of memory [2]
+* Different workout modes provide the right level for everyone [5]
 <img src="uploads/0e0aec917499f57d8bb114a8b4359663/Lumosity.jpg" height="150">
 
-**Literaturverzeichnis**
-[1] Swissvoice. CS50s. https://www.swissvoice.net/de/produkt/c50s-0 (Stand 09.11.2019).
-[2] Radio Regenbogen. Smartphone im Alter: Diese 10 Apps sollten Rentner und Senioren unbedingt kennen!. https://www.regenbogen.de/ratgeber/technik/20190206/die-top-10-senioren-apps-fuers-smartphone (Stand 09.11.2019).
-[3] Aptoide. Koala Phone Launcher Free. https://tomas-slavicek-koala-phone.de.aptoide.com/ (Stand 09.11.2019).
-[4] Apple Inc. App Store-Vorschau. Medisafe Pille Erinnerung. Arzneimittel korrekt einnehmen. MediSafe Inc. https://apps.apple.com/de/app/arznei-medikamente-alarm/id573916946 (Stand 09.11.2019).
-[5] Updated. Powered by Otto. Diese Apps für Senioren erleichtern den Alltag. https://www.otto.de/updated/ratgeber/diese-apps-fuer-senioren-erleichtern-den-alltag-73306/ (Stand 09.11.2019).
+**Bibliography**
+[1] Swissvoice. CS50s. https://www.swissvoice.net/de/produkt/c50s-0 (retrieved 09.11.2019).
+[2] Radio Regenbogen. Smartphone im Alter: Diese 10 Apps sollten Rentner und Senioren unbedingt kennen!. https://www.regenbogen.de/ratgeber/technik/20190206/die-top-10-senioren-apps-fuers-smartphone (retrieved 09.11.2019).
+[3] Aptoide. Koala Phone Launcher Free. https://tomas-slavicek-koala-phone.de.aptoide.com/ (retrieved 09.11.2019).
+[4] Apple Inc. App Store-Vorschau. Medisafe Pille Erinnerung. Arzneimittel korrekt einnehmen. MediSafe Inc. https://apps.apple.com/de/app/arznei-medikamente-alarm/id573916946 (retrieved 09.11.2019).
+[5] Updated. Powered by Otto. Diese Apps für Senioren erleichtern den Alltag. https://www.otto.de/updated/ratgeber/diese-apps-fuer-senioren-erleichtern-den-alltag-73306/ (retrieved 09.11.2019).
 
