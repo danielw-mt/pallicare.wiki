@@ -32,7 +32,7 @@
 * Enthält einen vereinfachten SMS-Editor, eine große Kontaktliste und eine Sammlung von touch-optimierten Apps (Kamera, Galerie, Wecker und eine Taschenlampe)
 * Andere Anwendungen wie Maps oder Skype können auch aus dem Koala-Menü gestartet werden
 * Empfangene Nachrichten und verpasste Anrufe haben große und gut sichtbare Benachrichtigungen [3]
-![Koala_Phone](uploads/9bdee4f2dc438377e17cf607a94ac16e/Koala_Phone.png)
+<img src="uploads/9bdee4f2dc438377e17cf607a94ac16e/Koala_Phone.png" height="150">
 
 **Medisafe Alarm**
 * Unterstützt dabei, rechtzeitig die notwendigen Tabletten und Pillen einzunehmen
@@ -44,11 +44,11 @@
 * Einfach bedienbare Erinnerungsfunktion mit unterschiedlichen Erinnerungstönen
 * Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
 * Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [4]
-![Medisafe_Alarm](uploads/86259ac4bf1b5772bb096c6c0e3564e0/Medisafe_Alarm.png)
+<img src="uploads/86259ac4bf1b5772bb096c6c0e3564e0/Medisafe_Alarm.png" height="150">
 
 **Tägliche Senioren Fitness Übung**
 * tägliche Routineübungen, die jeder einfach zuhause nachmachen kann [2]
-![Taegliche_Senioren_Fitness_Uebung](uploads/a0686f49c276b7b0ec031529e11a8ac5/Taegliche_Senioren_Fitness_Uebung.png)
+<img src="uploads/a0686f49c276b7b0ec031529e11a8ac5/Taegliche_Senioren_Fitness_Uebung.png" height="150">
 
 
 **Mein Notruf**
@@ -61,7 +61,7 @@
 * Intensives Gehirntraining
 * Trainieren von Erinnerungsvermögen [2]
 * Verschiedene Workout-Modi bieten für jeden das richtige Level [5]
-![Lumosity](uploads/0e0aec917499f57d8bb114a8b4359663/Lumosity.jpg)
+<img src="uploads/0e0aec917499f57d8bb114a8b4359663/Lumosity.jpg" height="150">
 
 **Literaturverzeichnis**
 [1] Swissvoice. CS50s. https://www.swissvoice.net/de/produkt/c50s-0 (Stand 09.11.2019).
