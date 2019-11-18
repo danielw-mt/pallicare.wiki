@@ -71,3 +71,35 @@
 [4] Apple Inc. App Store-Vorschau. Medisafe Pille Erinnerung. Arzneimittel korrekt einnehmen. MediSafe Inc. https://apps.apple.com/de/app/arznei-medikamente-alarm/id573916946 (retrieved 09.11.2019).
 [5] Updated. Powered by Otto. Diese Apps für Senioren erleichtern den Alltag. https://www.otto.de/updated/ratgeber/diese-apps-fuer-senioren-erleichtern-den-alltag-73306/ (retrieved 09.11.2019).
 
+
+
+**Summary „My Data Store: Toward User Awareness and Control on Personal Data“**
+* Data Store Platform
+* Secure digital space
+* Owned and controlled by user
+* acting as repository for personal info
+* enabling people to control and share their Personal Data
+* delivering a set of web based services enabling them to collect, manage, control and exploit their ubiquitously collected Personal Data
+* data collecetd from mobile phones (study with 63 participants)
+* preliminary results: 
+  * show improvement over the users’ awareness of their Personal Data and the perceived usefulness of the tool
+* so far: most of collected Personal Data were static
+* smartphones enable the collection and processing of highly dynamic Personal Data in a pervasive environment
+* limited involvement of users in their data life cycle results in lack of transparency concerning to whom and for what purpose their data has been used 🡪 new user centric model for Personal Data management has been proposed 
+(enabling higher control over lifecycle of Data)
+* Researchers and companies have started developing repositories e.g openpds.org for various types of Personal Data collected online
+* Functionalities: Collection, Sharing, Deletion, Users are provided with visualizations having different levels of aggregation 
+* Data Organization (Patient Data automatically sensed by smartphones)
+* To simplify user experience and control, data have been organized in Data Regions  were grouped in 5 Data Regions
+  * Locations (data from GPS & WiFi)
+  * Social Interaction (data about SMS & Bluetooth hits)
+  * Environment (data from external sensors)
+  * Mood
+  * Expenses
+* Results
+  * 51% of the participants found very relevant the Individual Aggregated Views and the Collection
+  * Cancellation was found relevant only for 33%
+  * Individual Views of communication daily expenses, daily mood states, and interactions were found relevant by more than the 75%
+  * Functionality of comparing own behaviors with the behaviors of other participants was found useful/very useful (37%) or adequately useful (43%)
+  * consider transparency in PD systems more important
+
