@@ -50,7 +50,7 @@
 
 **Mein Notruf**
 * per Knopfdruck den Notdienst alarmieren, ohne sprechen zu müssen
-* Vorteil: Die Notrufzentrale weiß sofort, wer den Notruf abgesetzt hat, wo sich die Person befindet (GPS-Funktion des Smartphones, Voraussetzung: eingeschaltet)  mit Rückruf
+* Vorteil: Die Notrufzentrale weiß sofort, wer den Notruf abgesetzt hat, wo sich die Person befindet (GPS-Funktion des Smartphones, Voraussetzung: eingeschaltet) 🡪 mit Rückruf
 * schnelle und sehr exakt Ortung [2]
 
 
