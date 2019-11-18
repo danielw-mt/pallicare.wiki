@@ -42,7 +42,7 @@
 * Über 20 verschiedene Messungen wie Blutdruck oder Gewicht erfassen
 * Einfach bedienbare Erinnerungsfunktion mit unterschiedlichen Erinnerungstönen
 * Einnahmeberichte zum Senden als PDF an Arzt oder Pfleger
-* Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [5]
+* Verwaltung mehrerer Konten möglich, zum Beispiel die von Familienangehörigen [4]
 
 **Tägliche Senioren Fitness Übung**
 * tägliche Routineübungen, die jeder einfach zuhause nachmachen kann [2]
@@ -57,5 +57,5 @@
 **Lumosity**
 * Intensives Gehirntraining
 * Trainieren von Erinnerungsvermögen [2]
-* Verschiedene Workout-Modi bieten für jeden das richtige Level [7]
+* Verschiedene Workout-Modi bieten für jeden das richtige Level [6]
 
