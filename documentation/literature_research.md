@@ -28,4 +28,3 @@
  * SOS-Taste: Benachrichtigung von bis zu 5 Personen per Sprachanruf, SMS, Geolokalisierung
 * Sprachausgabe der gespeicherten Nachrichten & gedrückten Zifferntasten [1]
 {{image.png}}
-
