@@ -27,3 +27,5 @@ public class QuestionnaireActivity extends BaseActivity {
     }
 }
 ```
+
+Link to snippet: https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/snippets/14
