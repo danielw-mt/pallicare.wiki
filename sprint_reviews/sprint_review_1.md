@@ -11,6 +11,8 @@
 ## Documentation
 
 **Feedback from the two older men**
+* Algorithm build for vital signs rule based motor
+  * that evaluates when people have died 
 * **Confidential construction and profits**
 * Do people accept that? 
 * Reduce so much that interest is aroused and trust is created (acceptance!)
@@ -68,10 +70,6 @@
 
 **Add devices - screen**
 * must the doctor / person of care do together with the patient
-* but what happens when you want to change or there are problems? 
-
-
-* Algorithm build for vital signs rule based motor
-  * that evaluates when people have died  
+* but what happens when you want to change or there are problems?  
 
 
