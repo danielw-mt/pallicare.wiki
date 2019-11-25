@@ -36,12 +36,17 @@
 * new user? 
 * Data goes to ...
 * For whom is PalliCare? 
+*When App opens the first time, then a text and everything behind it grayed out (also with location and bluetooth) 
 
 **Overview Screen**
 * How are you today? / How am I today?
 * Status report? 
 
 **Questionnaire**
+* at the top of each screen no question 
+  * question at beginning: "Kreuzen Sie an ..." 
+  * could be simpler
+  * how it is in the midos!
 * Smileys are good!
 * not a checkbox --> better as a button (button with smiley and description)
 * top introduction sentence and then keywords
@@ -66,5 +71,7 @@
 * but what happens when you want to change or there are problems? 
 
 
+* Algorithm build for vital signs rule based motor
+  * that evaluates when people have died  
 
 
