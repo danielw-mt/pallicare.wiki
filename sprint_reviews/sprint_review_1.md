@@ -42,5 +42,29 @@
 * Status report? 
 
 **Questionnaire**
- 
+* Smileys are good!
+* not a checkbox --> better as a button (button with smiley and description)
+* top introduction sentence and then keywords
+* **Pain** --> differentiate
+  * differentiating pretend is helpful with a few hints (what kind of pain) with a few blank lines
+  * what kind of pain overlays other things and can always change
+* **Weakness**
+  * dizziness or hematorial
+   * must differentiate more
+* once again an overview of what you have specified and then change or save
+* at the end of the questionnaire: tell if you need a doctor
+  * does not feel asked if you need a doctor
+  * but has to consider if you really need one 
+  * e.g. if 3 times "strong"/"medium" --> possibility to ask if a doctor is needed
+
+**Emergency button**
+* multiple selection options for who should be called
+* larger font and larger button
+
+**Add devices - screen**
+* must the doctor / person of care do together with the patient
+* but what happens when you want to change or there are problems? 
+
+
+
 
