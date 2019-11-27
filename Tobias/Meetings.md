@@ -70,12 +70,29 @@ e.g. Patient always has high blood pressure —> Alarm goes on at different valu
 * Dataset from Tobis Paper
   * "Supporting info 4"
   * Illness and psychometric data
-  * related to anxiety
-  * more than 10.000 patient data
-  * also ECOG, if having brain tumor, ...
+  * Related to anxiety
+  * More than 10.000 patient data
+  * Also ECOG, if having brain tumor, ...
+  * Data-mining approach?!
 
 * Biometric data
   * Getting simulated database from Tobi (HiWi will do that)
-  * rule based learning 
-  * intraindividuel trends: over last 2 weeks and where it changes significantly 
+  * Rule based learning 
+  * Intraindividuel trends: over last 2 weeks and where it changes significantly 
   * **NOT:** Database from Prokosch --> only psychometric data, otherwise almost text
+  * **Delphi-Method**: systematic, multi-stage survey procedure with feedback and is an estimation method which serves to be able to estimate future events, trends, technical developments and the like as well as possible (https://de.wikipedia.org/wiki/Delphi-Methode)
+
+* Desktop-App for Doctor
+  * Doctor and SAPV-Team using same Interface
+  * Overiew of many patients with color 
+  * With color (traffic lights) --> with gradient and critical graident are clearly visible
+  * View must be clearly arranged and that also immediatly sees where it's critical --> data security
+  * click on one "Person on Overview" and then it's highlighted what is critical 
+
+* Next of Kin: Having patient interface
+  * Enter for patient or as patient
+  * also like in patient screen: sees that patient is not going well right now
+
+
+* Outlook: SAPV-Team fastest and shortest route from patient to patient
+  
