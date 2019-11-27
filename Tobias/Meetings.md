@@ -62,3 +62,20 @@ e.g. Patient always has high blood pressure —> Alarm goes on at different valu
 * print single scores of midos, not the overall score (because it is not that meaningfull), don’t show zero symptoms 
 
 —> Offer that 2 elderly people look over MockUp and make suggestions / improvements
+
+
+**2019-11-08**
+
+
+* Dataset from Tobis Paper
+  * "Supporting info 4"
+  * Illness and psychometric data
+  * related to anxiety
+  * more than 10.000 patient data
+  * also ECOG, if having brain tumor, ...
+
+* Biometric data
+  * Getting simulated database from Tobi (HiWi will do that)
+  * rule based learning 
+  * intraindividuel trends: over last 2 weeks and where it changes significantly 
+  * **NOT:** Database from Prokosch --> only psychometric data, otherwise almost text
