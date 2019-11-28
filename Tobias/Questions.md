@@ -1,4 +1,5 @@
 **current questions**
+  * questionnaire: "Haben Sie weitere Beschwerden?" --> having the most common questions (10) for preselection
   * how often / when should a patient in a home setting measure biometric parameters (and maybe more accurate, which parameter when)?
   * legal question: How can we interpret patient data? 
   * Medical Devices in Hospital: wifi or Bluetooth, what is allowed and possible?
