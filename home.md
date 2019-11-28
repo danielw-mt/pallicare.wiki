@@ -12,6 +12,8 @@ Our system aims to increase the safety and also the feeling of safety of palliat
 
 [1] https://www.who.int/cancer/palliative/definition/en/
 
+### Story - video
+![PalliCare_story_video](uploads/f73eb90db56558907458e97c776a7726/PalliCare_story_video.mp4)
 
 
 ## Team info
