@@ -9,7 +9,7 @@
   * Related to anxiety
   * More than 10.000 patient data
   * Also ECOG, if having brain tumor, ...
-  * Data-mining approach?! <p>
+  * What can we do with it?! Data-mining approach?! <p>
   
 * Biometric data
   * Getting simulated database from Tobias which contains realistic but not real data, maybe 10-20 patients  
