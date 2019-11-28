@@ -25,7 +25,9 @@
   * Doctor and SAPV-Team using same Interface (which should ideally be a desktop or browser app)
   * Overview which shows all patients, the status of the patient should be clearly visible (traffic light colors: everything normal -> green (or maybe just white), something wrong -> yellow, critical -> red) 
   * View must be arranged in a way that it is immediately visible which patients are ranked as critical --> data security (?)
-  * if doctor clicks on one patient shown in the overview, he sees more information and it's highlighted what param is critical <p>
+  * if doctor clicks on one patient shown in the overview, he sees more information and it's highlighted what param is critical  
+<img src="uploads/e208fda6b016efa18cf031e867cc9f9a/doctors_view.jpeg" width="60%">
+<p>
 
 * Next of Kin 
   * should have the same interface as the patient (the nok is able to do and see the same things as the patients)
@@ -74,7 +76,7 @@ ___
   * Biometric data: drinking (volume of fluid) (manually), how often goes to toilette (frequency of stools), how mobile a patient is (backlog)
   * ECOG: 0 to 5 (dead) stages, describes how mobile a Patient ist (nr. 3: more than 50 % in bed than outside) https://www.kompetenznetz-leukaemie.de/content/aerzte/scores/performance_status/
 
- ![image](uploads/4c5bc9c29bf02bb66a2a9829ba1ac943/image.png)
+<img src="uploads/4c5bc9c29bf02bb66a2a9829ba1ac943/image.png" width="60%">
 
   * **No yesterday option** (depends on patient) --> Algo decides by itself
   * Reminding Patient (call or ringing sound)
