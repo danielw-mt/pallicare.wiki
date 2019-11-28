@@ -1,6 +1,44 @@
-documentation for meetings with Tobias
+# Meetings with Tobias - Notes
 
-**2019-11-08**
+## 2019-11-25
+
+
+* Dataset from Tobias (["Patients in palliative care - Development of a predictive model for anxiety using routine data"](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179415#sec017))
+  * dataset is publicly available, see "Supporting info 4"
+  * Illness and psychometric data
+  * Related to anxiety
+  * More than 10.000 patient data
+  * Also ECOG, if having brain tumor, ...
+  * Data-mining approach?! <p>
+  
+* Biometric data
+  * Getting simulated database from Tobias which contains realistic but not real data, maybe 10-20 patients  
+(one of Tobias HiWis will take care of that)
+  * Some kind of rule based analysis of the patients' biometric data -> these "rules" would be provided by experts
+  * Intra-individual trends: for example, this param changed significantly over a defined period of time 
+  * **NOT:** Database of Prof. Prokosch -> this would be the "normal hospital data", for palliative patients it's only psychometric data, otherwise almost text -> which is basically the same as the public database from the anxiety paper, so we can just use that one
+  * **Delphi-Method**: systematic, multi-stage survey procedure with feedback and is an estimation method which serves to be able to estimate future events, trends, technical developments and the like as well as possible (https://de.wikipedia.org/wiki/Delphi-Methode)  
+-> this method would be used to generate rules/trends (e.g. if that value increases that much in that period of time, then the patient's status critical) which we then use as base to give patients feedback about their data  
+-> Tobias would take care of that and the just provide us the results <p>
+
+* Desktop-App for Doctor/SAPV-team (spezialisierte ambulante Palliativversorgung)
+  * Doctor and SAPV-Team using same Interface (which should ideally be a desktop or browser app)
+  * Overview which shows all patients, the status of the patient should be clearly visible (traffic light colors: everything normal -> green (or maybe just white), something wrong -> yellow, critical -> red) 
+  * View must be arranged in a way that it is immediately visible which patients are ranked as critical --> data security (?)
+  * if doctor clicks on one patient shown in the overview, he sees more information and it's highlighted what param is critical <p>
+
+* Next of Kin 
+  * should have the same interface as the patient (the nok is able to do and see the same things as the patients)
+  * data can be entered by the next of kin for the patient (and obviously by the patients themselves) -> it has to be logged if this value was entered by the patient or the nok, this could be important regarding data analysis as the nok is presumably biased)
+  * nok should see if patient is currently not feeling good (also like in the patients overview screen) <p>
+
+
+* Outlook
+  * for the SAPV-Team -> system could provide fastest/shortest/"best" route from patient to patient, also regarding the patients' current status <p>
+  
+___
+
+## 2019-11-08
 
 
 **Tobi´s Overview**
@@ -62,37 +100,3 @@ e.g. Patient always has high blood pressure —> Alarm goes on at different valu
 * print single scores of midos, not the overall score (because it is not that meaningfull), don’t show zero symptoms 
 
 —> Offer that 2 elderly people look over MockUp and make suggestions / improvements
-
-
-**2019-11-08**
-
-
-* Dataset from Tobis Paper
-  * "Supporting info 4"
-  * Illness and psychometric data
-  * Related to anxiety
-  * More than 10.000 patient data
-  * Also ECOG, if having brain tumor, ...
-  * Data-mining approach?!
-
-* Biometric data
-  * Getting simulated database from Tobi (HiWi will do that)
-  * Rule based learning 
-  * Intraindividuel trends: over last 2 weeks and where it changes significantly 
-  * **NOT:** Database from Prokosch --> only psychometric data, otherwise almost text
-  * **Delphi-Method**: systematic, multi-stage survey procedure with feedback and is an estimation method which serves to be able to estimate future events, trends, technical developments and the like as well as possible (https://de.wikipedia.org/wiki/Delphi-Methode)
-
-* Desktop-App for Doctor
-  * Doctor and SAPV-Team using same Interface
-  * Overiew of many patients with color 
-  * With color (traffic lights) --> with gradient and critical graident are clearly visible
-  * View must be clearly arranged and that also immediatly sees where it's critical --> data security
-  * click on one "Person on Overview" and then it's highlighted what is critical 
-
-* Next of Kin: Having patient interface
-  * Enter for patient or as patient
-  * also like in patient screen: sees that patient is not going well right now
-
-
-* Outlook: SAPV-Team fastest and shortest route from patient to patient
-  
