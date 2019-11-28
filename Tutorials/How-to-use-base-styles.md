@@ -10,7 +10,24 @@ How to use it:
 * define unique id
 * set the style attribute `style="@style/PalliCare.xxx"` (see example below)
 * if any of the default attribute values which were predefined in the corresponding style doesn't fit you needs, you should use the default style anyway, but just overwrite these values (see example below) 
-* set additional layout attributes 
+* set additional layout attributes  
 
+'''
 
+<androidx.cardview.widget.CardView
 
+        android:id="@+id/your_cards_id"
+        style="@style/PalliCare.CardView"
+        app:layout_constraintBottom_toTopOf="@id/xxx"
+        app:layout_constraintTop_toBottomOf="@id/yyy">
+
+        <Button
+            android:id="@+id/button_access"
+            style="@style/PalliCare.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_access_settings" />
+
+</androidx.cardview.widget.CardView>
+
+'''
