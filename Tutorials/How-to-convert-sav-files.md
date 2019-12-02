@@ -1,9 +1,10 @@
 Datasets can be saved as .sav file (which is usually the case if SPSS is used). 
 
-To convert these files into .csv or .xlsx just use this jupyter notebook: [sav_to_csv.ipynb](uploads/ceefa8ccef954fe0fa1a215203e5bd9e/sav_to_csv.ipynb)
+To convert these files into .csv or .xlsx just use this jupyter notebook: [sav_to_csv.ipynb](uploads/ceefa8ccef954fe0fa1a215203e5bd9e/sav_to_csv.ipynb)  
+(fyi: it might take a few seconds to convert larger datasets, especially to xlsx)
 
 
-or use this python code snippet (and adapt path and file names if necessary):
+Or use this python code snippet (and adapt path and file names if necessary):
 
 ```
 import pandas as pd
