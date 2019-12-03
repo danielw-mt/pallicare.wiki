@@ -16,3 +16,6 @@
 
 
 # Other classes ?
+
+### ContactCardViewHolder
+Used library for round imageViews: https://github.com/hdodenhof/CircleImageView
