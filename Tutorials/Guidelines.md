@@ -77,8 +77,8 @@ Try to group similar attributes together
 4. Other layout attributes, sorted alphabetically 
 5. Remaining attributes, sorted alphabetically 
 
-###Java Style Rules
-####Naming and fields definition
+### Java Style Rules
+#### Naming and fields definition
 Fields should be defined at the **top** of the file
 * Private, non-static field names start with **m**
 * Private, static field names start with **s**
