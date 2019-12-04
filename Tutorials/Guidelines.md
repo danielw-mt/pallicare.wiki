@@ -37,3 +37,8 @@
 | Focused | _focused |
 | Disabled | _disabled |
 | Selected | _selected |
+
+**Values files**
+* Resources file names: *lowercase_underscore*
+* Ressource files in value folders should be *plural* 
+strings.xml, styles.xml, dimens.xml, attrs.xml
