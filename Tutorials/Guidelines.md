@@ -4,7 +4,7 @@ https://github.com/ribot/android-guidelines/blob/master/project_and_code_guideli
 * Class names are written in UpperCamelCase
 * Classes that extend an Android component, the name of the class should end with name of component (e.g. SignInActivity, SignInFragment, ImageUploaderService, ChangePasswordDialog)
 ### Drawable files
-**Naming conventions for drawables**
+####Naming conventions for drawables
 
 | Type | Prefix |
 | ------ | ------ |
@@ -29,7 +29,7 @@ https://github.com/ribot/android-guidelines/blob/master/project_and_code_guideli
 | Tab Icon | ic_tab_ |
 | Dialog Icon | ic_dialog_ |
 
-**Naming conventions for selector state**
+####Naming conventions for selector state
 
 | State | Suffix |
 | ------ | ------ |
@@ -39,12 +39,12 @@ https://github.com/ribot/android-guidelines/blob/master/project_and_code_guideli
 | Disabled | _disabled |
 | Selected | _selected |
 
-**Values files**
+####Values files
 * Resources file names: *lowercase_underscore*
 * Ressource files in value folders should be *plural* 
 strings.xml, styles.xml, dimens.xml, attrs.xml
 
-**Layout Files* 
+####Layout Files
 
 | Component | Class Names | Layout Name |
 | ------ | ------ | ------ |
