@@ -152,3 +152,18 @@ When using one of the these components, you **must** define the keys as a static
 | Fragment Arguments | ARGUMENT_ |
 | Intent Extra | EXTRA_ |
 | Intent Action | ACTION_ |
+
+#### Formatting 
+https://source.android.com/devices/architecture/hidl/code-style#formatting (Stand 04.12.19)
+* **Whitespaces:** no trailing whitespace on lines; empty lines must not contain whitespaces
+* **Spaces vs. tabs:** use only spaces
+
+#### Line length limit
+https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+* Not exceed **100** characters
+* If line is longer than this limit there are usually two options to reduce ist length:
+** Extract a local variable or method (preferable)
+** Apply line-wrapping to divide a single line into multiple ones
+* There are two **exceptions** where it is possible to have lines longer than 100:
+** Lines that are not possible to split, e.g. long URLs in comments
+** package and import statements
