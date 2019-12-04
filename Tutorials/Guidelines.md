@@ -115,3 +115,12 @@ Use **4** space indents for blocks (never tabs)
 Use **8** space indents for line wraps, including function calls and assignments
 
 ![image](uploads/5bc9c7b993e7b0e986a0c881ef49e487/image.png)
+
+#### Use standard brace style
+Braces go on the same line as the code before them, they don’t go on their own line
+
+![image](uploads/3cc979384622e5477b9af7dacb5b635b/image.png)![image](uploads/aca00e27f390b4b30e408b76868c51f2/image.png)
+
+Braces around the statements are required unless the condition and the body fit on one line
+
+{{image.png}}
