@@ -66,4 +66,13 @@ IDs should be prefixed with the name of the element in lowercase underscore
 | ------ | ------ | ------ |
 | name of Android/Custom view class (e.g. Button --> btn_) | activity separated without activity_ (e.g. activity_select_measurement_input --> _ select_measurement_input_) | differentiate multiple elements in one screen (e.g. is a Button for saving --> _save) |
 
---> **--> btn_select_measurement_input_save**
+--> ** btn_select_measurement_input_save**
+
+#### Attribute ordering
+https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+Try to group similar attributes together
+1. View Id
+2. Style
+3. Layout width and height
+4. Other layout attributes, sorted alphabetically 
+5. Remaining attributes, sorted alphabetically 
