@@ -12,11 +12,11 @@
 | Card View | cv_ |
 | List View | lv_ |
 | Image View | img_ |
-| Button | btn_ |
-| Text View | tv_ |
-| Card View | cv_ |
-| List View | lv_ |
-| Image View | img_ |
+| Edit Text| et_ |
+| Check Box | chk_ |
+| Action Bar | ab_ |
+| Progress Bar | pb_ |
+| Dialog | dialog_ |
 
 **Naming conventions for selector state**
 
