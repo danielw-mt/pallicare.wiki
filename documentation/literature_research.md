@@ -2,6 +2,8 @@
 
 **Apps for older people**
 
+* I met the product owner of Alberta at the CONTANCT professional fair at Südcampus in Erlangen. They are a startup supported by Zollhof to improve the pallicative care management. That means the app is not for the chronically ill patient, but fore care services to improve driving routes, purchasing equipment, seeing the patient record or tracking the patient status.
+
 
 **Summary**
 * Volume of audio and ring tone adjustable 🡪 Hard of hearing 
