@@ -1,3 +1,5 @@
+**Naming conventions for selector state**
+
 | State| Suffix |
 | ------ | ------ |
 | Normal | _normal |
