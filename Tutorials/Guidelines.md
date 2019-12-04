@@ -90,10 +90,10 @@ Fields should be defined at the **top** of the file
 
 #### Treat acronyms as words 
 
-| Component | Class Names | Layout Name |
-| ------ | ------ | ------ |
-| Activity | UserProfileActivity | activity_user_profile |
-| Fragment | SignUpFragment | fragment_sign_up |
-| Dialog | ChangePasswordDialog | dialog_change_password | 
-| Adapter View Item | --- | item_personal |
-| Partial Layout | --- | partial_stats_bar |
+| Good | Bad |
+| ------ | ------ | 
+| XMLHttpRequest | XMLHTTPRequest | 
+| getCustomerId | getCustomerID | 
+| String url | String URL | 
+| long id | long ID | 
+ 
