@@ -1,4 +1,4 @@
-| Description | (use this as a template) |
+| State| Suffix |
 | ------ | ------ |
 | External libraries used | ... |
 | Development history | ... |
