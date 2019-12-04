@@ -142,4 +142,12 @@ Logical and consistant order
 6. Private methods
 7. Inner class or interfaces
 
+#### String constants, naming values
 
+| Type | Prefix |
+| ------ | ------ |
+| Button | btn_ |
+| Text View | tv_ |
+| Card View | cv_ |
+| List View | lv_ |
+| Image View | img_ |
