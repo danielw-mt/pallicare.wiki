@@ -119,8 +119,8 @@ Use **8** space indents for line wraps, including function calls and assignments
 #### Use standard brace style
 Braces go on the same line as the code before them, they don’t go on their own line
 
-![image](uploads/3cc979384622e5477b9af7dacb5b635b/image.png)![image](uploads/aca00e27f390b4b30e408b76868c51f2/image.png)
+![image](uploads/c2bed14c77d7f72457a2a7c29d2357c3/image.png)
 
 Braces around the statements are required unless the condition and the body fit on one line
 
-{{image.png}}
+![image](uploads/d77c91d774886d861c5294fd9d76a039/image.png)
