@@ -1,5 +1,7 @@
 | State| Suffix |
 | ------ | ------ |
-| External libraries used | ... |
-| Development history | ... |
-| Development history | ... |
+| Normal | _normal |
+| Pressed | _pressed |
+| Focused | _focused |
+| Disabled | _disabled |
+| Selected | _selected |
