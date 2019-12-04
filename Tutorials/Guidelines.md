@@ -12,21 +12,21 @@
 | Card View | cv_ |
 | List View | lv_ |
 | Image View | img_ |
-| Edit Text| et_ |
+| Edit Text | et_ |
 | Check Box | chk_ |
 | Action Bar | ab_ |
 | Progress Bar | pb_ |
 | Dialog | dialog_ |
-| Button | btn_ |
-| Text View | tv_ |
-| Card View | cv_ |
-| List View | lv_ |
-| Image View | img_ |
-| Edit Text| et_ |
-| Check Box | chk_ |
-| Action Bar | ab_ |
-| Progress Bar | pb_ |
-| Dialog | dialog_ |
+| Menu | menu_ |
+| Notification | notification_ |
+| Radio Button | rb_ |
+| Toggle Button | tb_ |
+| Icon | ic_ |
+| Launcher Icon | ic_launcher_ |
+| Menu & Action Bar Icon | ic_menu_ |
+| Status Bar Icon | ic_stat_notify_ |
+| Tab Icon | ic_tab_ |
+| Dialog Icon | ic_dialog_ |
 
 **Naming conventions for selector state**
 
