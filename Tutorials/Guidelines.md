@@ -5,7 +5,7 @@
 ### Drawable files
 **Naming conventions for drawables**
 
-| State| Suffix |
+| State | Suffix |
 | ------ | ------ |
 | Normal | _normal |
 | Pressed | _pressed |
