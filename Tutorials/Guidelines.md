@@ -57,3 +57,4 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 # Code Guidelines
 https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
 ### XML Style Rules
+#### ID naming
