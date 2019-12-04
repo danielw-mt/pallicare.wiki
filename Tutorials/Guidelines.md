@@ -124,3 +124,22 @@ Braces go on the same line as the code before them, they don’t go on their own
 Braces around the statements are required unless the condition and the body fit on one line
 
 ![image](uploads/d77c91d774886d861c5294fd9d76a039/image.png)
+
+#### Logging guidelines
+* Log.v(String tag, String msg)   (verbose)
+* Log.d(String tag, String msg)   (debug)
+* Log.i(String tag, String msg)   (information)
+* Log.w(String tag, String msg)   (warning)
+* Log.e(String tag, String msg)   (error)
+
+#### Class member ordering
+Logical and consistant order 
+1. Constants
+2. Fields
+3. Constructors
+4. Override methods and callbacks (public or private)
+5. Public methods
+6. Private methods
+7. Inner class or interfaces
+
+
