@@ -55,6 +55,16 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 | Partial Layout | --- | partial_stats_bar |
 
 # Code Guidelines
-https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
 ### XML Style Rules
 #### ID naming
+https://jeroenmols.com/blog/2016/03/07/resourcenaming/ (Stand 04.12.19)
+
+<WHAT>_<WHERE>_<DESCRIPTION>
+
+| Component | Class Names | Layout Name |
+| ------ | ------ | ------ |
+| Activity | UserProfileActivity | activity_user_profile |
+| Fragment | SignUpFragment | fragment_sign_up |
+| Dialog | ChangePasswordDialog | dialog_change_password | 
+| Adapter View Item | --- | item_personal |
+| Partial Layout | --- | partial_stats_bar |
