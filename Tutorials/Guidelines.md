@@ -12,6 +12,11 @@
 | Card View | cv_ |
 | List View | lv_ |
 | Image View | img_ |
+| Button | btn_ |
+| Text View | tv_ |
+| Card View | cv_ |
+| List View | lv_ |
+| Image View | img_ |
 
 **Naming conventions for selector state**
 
