@@ -58,13 +58,10 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 ### XML Style Rules
 #### ID naming
 https://jeroenmols.com/blog/2016/03/07/resourcenaming/ (Stand 04.12.19)
+IDs should be prefixed with the name of the element in lowercase underscore
 
-<WHAT>_<WHERE>_<DESCRIPTION>
+**<WHAT>_<WHERE>_<DESCRIPTION>**
 
-| Component | Class Names | Layout Name |
+| WHAT | WHERE | DESCRIPTION |
 | ------ | ------ | ------ |
-| Activity | UserProfileActivity | activity_user_profile |
-| Fragment | SignUpFragment | fragment_sign_up |
-| Dialog | ChangePasswordDialog | dialog_change_password | 
-| Adapter View Item | --- | item_personal |
-| Partial Layout | --- | partial_stats_bar |
+| name of Android/Custom view class (e.g. Button --> btn_) | activity separated without activity_ (e.g. activity_select_measurement_input --> _select_measurement_input_) | differentiate multiple elements in one screen (e.g. is a Button for saving --> _save) |
