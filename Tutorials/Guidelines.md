@@ -143,11 +143,12 @@ Logical and consistant order
 7. Inner class or interfaces
 
 #### String constants, naming values
+When using one of the these components, you **must** define the keys as a statical final fields and they should be prefixed as indicated below.
 
-| Type | Prefix |
+| Element | Field Name Prefix |
 | ------ | ------ |
-| Button | btn_ |
-| Text View | tv_ |
-| Card View | cv_ |
-| List View | lv_ |
-| Image View | img_ |
+| SharedPreferences| PREF_ |
+| Bundle | BUNDLE_ |
+| Fragment Arguments | ARGUMENT_ |
+| Intent Extra | EXTRA_ |
+| Intent Action | ACTION_ |
