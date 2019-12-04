@@ -45,10 +45,10 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 
 **Layout Files* 
 
-| State | Suffix | ... |
+| Component | Class Names | Layout Name |
 | ------ | ------ | ------ |
-| Normal | _normal | ... |
-| Pressed | _pressed | ... |
-| Focused | _focused | ... | 
-| Disabled | _disabled | ... |
-| Selected | _selected | ... |
+| Activity | UserProfileActivity | activity_user_profile |
+| Fragment | SignUpFragment | fragment_sign_up |
+| Dialog | ChangePasswordDialog | dialog_change_password | 
+| Adapter View Item | --- | item_personal |
+| Partial Layout | --- | partial_stats_bar |
