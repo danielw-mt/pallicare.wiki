@@ -104,3 +104,10 @@ https://source.android.com/setup/contribute/code-style#treat-acronyms-as-words (
 ![image](uploads/7f11115622f34a86cd9404511e4399c5/image.png)
 and 
 ![image](uploads/5dbe155b01886084f45b620b0782fd81/image.png)
+
+#### Use spaces for identation 
+https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+Use **4** space indents for blocks (never tabs) 	
+![image](uploads/f02aa582b59bff1d104a337388437c93/image.png)
+Use **8** space indents for line wraps, including function calls and assignments
+![image](uploads/5bc9c7b993e7b0e986a0c881ef49e487/image.png)
