@@ -88,3 +88,12 @@ Fields should be defined at the **top** of the file
 * Interface names must start with an I followed by an **UpperCamleCase / PascalCase** name
 * Function names, arguments, return variables use **lowerCamelCase**
 
+#### Treat acronyms as words 
+
+| Component | Class Names | Layout Name |
+| ------ | ------ | ------ |
+| Activity | UserProfileActivity | activity_user_profile |
+| Fragment | SignUpFragment | fragment_sign_up |
+| Dialog | ChangePasswordDialog | dialog_change_password | 
+| Adapter View Item | --- | item_personal |
+| Partial Layout | --- | partial_stats_bar |
