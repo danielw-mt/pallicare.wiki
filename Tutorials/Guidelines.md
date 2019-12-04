@@ -1,3 +1,10 @@
+# File Naming
+### Class files
+* Class names are written in UpperCamelCase
+* Classes that extend an Android component, the name of the class should end with name of component (e.g. SignInActivity, SignInFragment, ImageUploaderService, ChangePasswordDialog)
+### Drawable files
+**Naming conventions for drawables**
+
 **Naming conventions for selector state**
 
 | State| Suffix |
