@@ -5,17 +5,17 @@
 ### Drawable files
 **Naming conventions for drawables**
 
-| State | Suffix |
+| Type | Prefix |
 | ------ | ------ |
-| Normal | _normal |
-| Pressed | _pressed |
-| Focused | _focused |
-| Disabled | _disabled |
-| Selected | _selected |
+| Button | btn_ |
+| Text View | tv_ |
+| Card View | cv_ |
+| List View | lv_ |
+| Image View | img_ |
 
 **Naming conventions for selector state**
 
-| State| Suffix |
+| State | Suffix |
 | ------ | ------ |
 | Normal | _normal |
 | Pressed | _pressed |
