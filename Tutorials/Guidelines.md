@@ -45,8 +45,8 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 
 **Layout Files* 
 
-| State | Suffix | ...|
-| ------ | ------ | ...|
+| State | Suffix | ... |
+| ------ | ------ | ------ |
 | Normal | _normal | ... |
 | Pressed | _pressed | ... |
 | Focused | _focused | ... | 
