@@ -64,4 +64,4 @@ IDs should be prefixed with the name of the element in lowercase underscore
 
 | WHAT | WHERE | DESCRIPTION |
 | ------ | ------ | ------ |
-| name of Android/Custom view class (e.g. Button --> btn_) | activity separated without activity_ (e.g. activity_select_measurement_input --> _select_measurement_input_) | differentiate multiple elements in one screen (e.g. is a Button for saving --> _save) |
+| name of Android/Custom view class (e.g. Button --> btn_) | activity separated without activity_ (e.g. activity_select_measurement_input --> _ select_measurement_input_) | differentiate multiple elements in one screen (e.g. is a Button for saving --> _save) |
