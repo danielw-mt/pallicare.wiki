@@ -42,3 +42,13 @@
 * Resources file names: *lowercase_underscore*
 * Ressource files in value folders should be *plural* 
 strings.xml, styles.xml, dimens.xml, attrs.xml
+
+**Layout Files* 
+
+| State | Suffix |
+| ------ | ------ |
+| Normal | _normal |
+| Pressed | _pressed |
+| Focused | _focused |
+| Disabled | _disabled |
+| Selected | _selected |
