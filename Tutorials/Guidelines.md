@@ -97,3 +97,9 @@ Fields should be defined at the **top** of the file
 | String url | String URL | 
 | long id | long ID | 
  
+#### Use TODO comments
+https://source.android.com/setup/contribute/code-style#treat-acronyms-as-words (Stand 04.12.19)
+* For code that is temporary, a short-term solution, or good-enough but not perfect
+* Should include the tring TODO in all caps, followed by a colon: 
+![image](uploads/7f11115622f34a86cd9404511e4399c5/image.png)
+
