@@ -1,5 +1,6 @@
 # File Naming
 ### Class files
+https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
 * Class names are written in UpperCamelCase
 * Classes that extend an Android component, the name of the class should end with name of component (e.g. SignInActivity, SignInFragment, ImageUploaderService, ChangePasswordDialog)
 ### Drawable files
