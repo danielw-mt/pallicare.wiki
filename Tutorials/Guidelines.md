@@ -76,3 +76,15 @@ Try to group similar attributes together
 3. Layout width and height
 4. Other layout attributes, sorted alphabetically 
 5. Remaining attributes, sorted alphabetically 
+
+###Java Style Rules
+####Naming and fields definition
+Fields should be defined at the **top** of the file
+* Private, non-static field names start with **m**
+* Private, static field names start with **s**
+* Other fields start with a lower case letter
+* Static final fields (constants) are ALL_CAPS_WITH_UNDERSCORES
+* Struct/union field names use lowerCamelCase
+* Interface names must start with an I followed by an **UpperCamleCase / PascalCase** name
+* Function names, arguments, return variables use **lowerCamelCase**
+
