@@ -1,6 +1,5 @@
 # File Naming
-(["Source, access at 04.12.19"](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md))
-(["Source access at 04.12.19"](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179415#sec017))
+([Source, access at 04.12.19](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md))
 ### Class files
 * Class names are written in UpperCamelCase
 * Classes that extend an Android component, the name of the class should end with name of component (e.g. SignInActivity, SignInFragment, ImageUploaderService, ChangePasswordDialog)
@@ -58,7 +57,7 @@ strings.xml, styles.xml, dimens.xml, attrs.xml
 # Code Guidelines
 ### XML Style Rules
 #### ID naming
-https://jeroenmols.com/blog/2016/03/07/resourcenaming/ (Stand 04.12.19)
+([Source, access at 04.12.19](https://jeroenmols.com/blog/2016/03/07/resourcenaming/))
 IDs should be prefixed with the name of the element in lowercase underscore
 
 **<WHAT>_<WHERE>_<DESCRIPTION>**
@@ -70,7 +69,7 @@ IDs should be prefixed with the name of the element in lowercase underscore
 --> ** btn_select_measurement_input_save**
 
 #### Attribute ordering
-https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+([Source, access at 04.12.19](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md))
 Try to group similar attributes together
 1. View Id
 2. Style
@@ -99,7 +98,7 @@ Fields should be defined at the **top** of the file
 | long id | long ID | 
  
 #### Use TODO comments
-https://source.android.com/setup/contribute/code-style#treat-acronyms-as-words (Stand 04.12.19)
+([Source, access at 04.12.19](https://source.android.com/setup/contribute/code-style#treat-acronyms-as-words))
 * For code that is temporary, a short-term solution, or good-enough but not perfect
 * Should include the tring TODO in all caps, followed by a colon: 
 ![image](uploads/7f11115622f34a86cd9404511e4399c5/image.png)
@@ -107,7 +106,7 @@ and
 ![image](uploads/5dbe155b01886084f45b620b0782fd81/image.png)
 
 #### Use spaces for identation 
-https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+([Source, access at 04.12.19](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md))
 
 Use **4** space indents for blocks (never tabs) 	
 
@@ -155,12 +154,12 @@ When using one of the these components, you **must** define the keys as a static
 | Intent Action | ACTION_ |
 
 #### Formatting 
-https://source.android.com/devices/architecture/hidl/code-style#formatting (Stand 04.12.19)
+([Source, access at 04.12.19](https://source.android.com/devices/architecture/hidl/code-style#formatting))
 * **Whitespaces:** no trailing whitespace on lines; empty lines must not contain whitespaces
 * **Spaces vs. tabs:** use only spaces
 
 #### Line length limit
-https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md (Stand 04.12.19)
+([Source, access at 04.12.19](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md))
 * Not exceed **100** characters
 * If line is longer than this limit there are usually two options to reduce ist length:
 ** Extract a local variable or method (preferable)
