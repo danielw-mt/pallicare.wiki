@@ -23,4 +23,8 @@ Used library for round imageViews: https://github.com/hdodenhof/CircleImageView
 
 
 # Web App
-![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png)
+ Description | (use this as a template) |
+| ------ | ------ |
+| Primary author | Daniel Wagner |
+| External libraries used | ... |
+| Development history | [Issue 116](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/116) ![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png) Removed all components from dashboard template that aren't necessary. Copy pasted cards with headers and footer|
