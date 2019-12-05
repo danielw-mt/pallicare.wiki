@@ -11,6 +11,7 @@
 
 | Description | (use this as a template) |
 | ------ | ------ |
+| Primary author | Ulla Sternemann |
 | External libraries used | ... |
 | Development history | ... |
 
