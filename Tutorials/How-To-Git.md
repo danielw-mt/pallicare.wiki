@@ -16,17 +16,21 @@ Way better (in my opinion) is rebasing. You can see this in the upper part of th
 More about rebasing is [here](https://git-scm.com/book/de/v1/Git-Branching-Rebasing).
 
 *How to rebase?*
-* git checkout development
-* git pull
-* git checkout featurebranch
-* pit pull
-* git rebase development  
->  This moves the entire feature branch to begin on the tip of the master branch, effectively incorporating all of the new commits in master. But, instead of using a merge commit, rebasing re-writes the project history by creating brand new commits for each commit in the original branch.
-Now it might happen to you (the same like it the merging strategy) that you have merge errors you have to fix. After doing that and checking that all features work as supposed you need to make sure that you still tested against the latest version of development.  
-* git checkout development
-* git pull  
+* Commit everything you did on your own featurebranch
+* *git checkout development*
+* *git pull*
+* *git checkout featurebranch*
+* *pit pull*
+* *git rebase development*
+>  This moves the entire feature branch to the top of the master branch, effectively incorporating all of the new commits in master. But, instead of using a merge commit, rebasing re-writes the project history by creating brand new commits for each commit in the original branch. Now it might happen to you (the same like it the merging strategy) that you have merge errors you have to fix. To resolve merge errors follow the instructions printed to you. In concrete terms:
+* Resolve the merge conflict by editing the metioned conflictfile.
+* *git add conflictfile*
+* *git rebase --continue*
+> Repeat this as long as new conflicts arise, until the rebase has finished. After that just stay in this branch and check that all features work as supposed. If errors arise fix them. If everything works you can push your rebased featurebranch.
+* git push
+> If you pushed your branch already anytime before it is likely that an error occurs. It is mentioning, that your featurebranch is behind the origin featurebranch. That is caused because rebasing intendingly intentionally rewrites the history of your featurebranch . To fix this do a force push.
+* git push --force
 > Now it is time to merge the rebased feature branch into development. This step can be done by you locally but you WON'T BE ABLE TO PUSH this merge to development. That's why you SHOULDN'T DO the next command by yourself. Instead you have to write a merge request to me so I can take care of this step.
-* git merge feature 
 
 In GitKraken you can replace the three steps:
 * git checkout featurebranch
