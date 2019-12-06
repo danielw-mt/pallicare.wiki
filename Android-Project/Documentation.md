@@ -27,5 +27,5 @@ Used library for round imageViews: https://github.com/hdodenhof/CircleImageView
  Description | (use this as a template) |
 | ------ | ------ |
 | Primary author | Daniel Wagner |
-| External libraries used | https://www.digitalocean.com/community/tutorials/how-to-build-a-modern-web-application-to-manage-customer-information-with-django-and-react-on-ubuntu-18-04 |
+| External libraries used | https://www.digitalocean.com/community/tutorials/how-to-build-a-modern-web-application-to-manage-customer-information-with-django-and-react-on-ubuntu-18-04<br> **Django Restframework** is used to allow the react frontend to access the database. A REST API is used to manipulate Frontend elements<br> **Corsheaders** is used to allow the frontend application (browser) to make http requests to the Django Backend|
 | Development history | [Issue 116](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/116) ![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png) Removed all components from dashboard template that aren't necessary. Copy pasted cards with headers and footer|
