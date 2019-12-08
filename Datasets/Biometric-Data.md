@@ -33,4 +33,10 @@
 
 --> **sometimes zero**
 
+([Example 037]( https://physionet.org/content/mimicdb/1.0.0/037/03700001.txt
+))
+![image](uploads/53d09abad1d6d2e421ee950003ee6e3f/image.png)
+
+
+
 
