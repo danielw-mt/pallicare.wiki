@@ -85,10 +85,7 @@ Lass uns beginnen!
 Willkommen bei PalliCare!
 Sie werden eine Kontakt- und Notfallperson für einen Patienten sein.
 Ich werde die Gesundheitsdaten des Patienten aufzeichnen, damit ich ihm/ihr Informationen über die Gesundheit geben kann. 
-
 Sie können diese Daten anschauen und somit einen Überblick über den Gesundheitszustand des Patienten bekommen.
-
 Im Notfall, falls es dem Patienten nicht gut geht, werden Sie benachrichtigt und somit sofort eingreifen, falls es ihm/ihr nicht gut gehen sollte.
-
 Durch Sie wird sich der Patient sicher fühlen und auch Sie werden immer einen Überblick über den Gesundheitszustand des Patienten haben.
 Lass uns beginnen!  
