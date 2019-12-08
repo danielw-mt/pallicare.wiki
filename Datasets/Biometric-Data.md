@@ -24,3 +24,12 @@
 | cvp | central venous pressure (Blutdruck vor dem rechten Vorhof Herzens in oberen Hohlvene |
 | ple | fingertip plethysmograph (Volumenschwankungen von Körperteilen / Organen graphisch registiert |
 
+* **ABP**: Aterial Blood Pressure 
+* **HR**: Heart Rate
+* **SPO2**: peripheral capillary oxygen saturation
+* **PULSE**: 
+* **RESP**: Respiration
+* **NBP**: Noninvasive Blood Pressure
+--> **sometimes zero**
+
+
