@@ -33,9 +33,18 @@
 
 --> **sometimes zero**
 
+**Example 037 (01 bis 186)** 
 ([Example 037]( https://physionet.org/content/mimicdb/1.0.0/037/03700001.txt
 ))
+
 ![image](uploads/53d09abad1d6d2e421ee950003ee6e3f/image.png)
+
+**Example 212 (01 bis 248)** 
+([Example 212](https://physionet.org/content/mimicdb/1.0.0/
+))
+
+![image](uploads/247bc9f3b7d15848830de4b5410e3339/image.png)
+
 
 
 
