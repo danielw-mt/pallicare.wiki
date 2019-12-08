@@ -1,6 +1,6 @@
 # Literature research
 
-**Apps for older people**
+## Apps for older people
 
 * I met the product owner of Alberta at the CONTANCT professional fair at Südcampus in Erlangen. They are a startup supported by Zollhof to improve the pallicative care management. That means the app is not for the chronically ill patient, but fore care services to improve driving routes, purchasing equipment, seeing the patient record or tracking the patient status.
 
@@ -75,7 +75,7 @@
 
 
 
-**Summary „My Data Store: Toward User Awareness and Control on Personal Data“**
+## Summary „My Data Store: Toward User Awareness and Control on Personal Data“
 * Data Store Platform
 * Secure digital space
 * Owned and controlled by user
