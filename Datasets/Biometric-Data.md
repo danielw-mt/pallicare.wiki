@@ -30,6 +30,7 @@
 * **PULSE**: 
 * **RESP**: Respiration
 * **NBP**: Noninvasive Blood Pressure
+
 --> **sometimes zero**
 
 
