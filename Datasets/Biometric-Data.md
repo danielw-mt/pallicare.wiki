@@ -45,7 +45,29 @@
 
 ![image](uploads/247bc9f3b7d15848830de4b5410e3339/image.png)
 
+**Example 208** 
+([Example 208](https://physionet.org/content/mimicdb/1.0.0/208/20800001.txt
+))
 
+![image](uploads/fef99b2ad8791427b0d1513869d4380a/image.png)
 
+# Waveform Database
+
+## Multi-Parameter Database
+* variety of digitized physiologic signals in each recording
+ 
+**MGH/MF Waveform Database** 
+([MGH/MF Waveform Database](https://physionet.org/content/mghdb/1.0.0/))
+* electronic recordings of hemodynamic and electrocardiographic waveforms of stable and unstable patients in critical care units, operating rooms, and cardiac catheterization laboratories
+* Recordings from 250 patients 
+* Individual recordings vary in length from 12 to 86 minutes, and in most cases are about an hour long
+* Patient Guide: additional info age, sex, diagnoses, pertinent medical history, ECG interpretation, ventilation, a timeline of events that occurred during the recording, and additional clinical observations
+* Typical recording: 
+** 3 ECG leads
+** arterial pressure
+** pulmonary arterial pressure
+** central venous pressure, respiratory impedance
+** airway CO2 waveforms
+** Some recordings: intra-cranial, left atrial, ventricular and/or intra-aortic-balloon pressure waveforms, ECG calibration, pressure zero, pressure calibration, pressure/catheter frequency response tests 
 
 
