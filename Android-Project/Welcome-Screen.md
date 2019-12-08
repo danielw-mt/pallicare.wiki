@@ -1,5 +1,3 @@
-# Patient 
-
 # Welcome Screen Patient
 ## Options because is quiet long 
 * reduce text
