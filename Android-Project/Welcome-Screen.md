@@ -3,6 +3,7 @@
 ## Second version for text of patient 
 * not personal because don’t know the patients name yet
 * Anrede: Du oder Sie? 
+
 Willkommen bei PalliCare!
 Ich werde dir dabei helfen, deine Gesundheitsdaten aufzuzeichnen.
 Ich erfasse deine Gesundheitsdaten, damit ich dir Informationen über deine Gesundheit geben kann. 
