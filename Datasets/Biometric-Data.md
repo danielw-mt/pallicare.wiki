@@ -70,4 +70,22 @@
 ** airway CO2 waveforms
 ** Some recordings: intra-cranial, left atrial, ventricular and/or intra-aortic-balloon pressure waveforms, ECG calibration, pressure zero, pressure calibration, pressure/catheter frequency response tests 
 
+![image](uploads/c86f1f8e3096b1259b6e81ccad66acda/image.png)
 
+# Quantitative Dehydration Estimation
+([Quantitative Dehydration Estimation](https://physionet.org/content/qde/1.0.0/
+))
+* Quantitative estimation of dehydration (total body water loss) using bioimpedance measurements, temperature measurements, salivary samples, and sweat sample
+* The task is to estimate total body water (TBW) loss using:
+** bioimpedance measurements
+** temperature measurements
+** salivary samples
+** sweat samples
+* TBW loss was induced by 120 minutes of physical exercise without fluid intake
+* Physical exercise consisted of running on an indoor treadmill and was partitioned into 8 intervals of 15 minutes
+* Every 15-minute running interval was followed by an 8-minute resting break in which bioimpedance, temperature, sweat, and saliva were collected / measured
+* TBW loss was assumed to be equal to the change in body weight, which was measured using a high-precision scale (+- 5 g accuracy)
+
+![image](uploads/e966bee9b26393b0a3b6d69980b6cb28/image.png)
+
+InBody 720: Using a diverse range of frequency from 1kHz to 1MHz
