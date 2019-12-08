@@ -12,4 +12,15 @@
 * 90 ICU (intensive care unit) patients --> 200 patient-days of real-time signals
 * Signal & periodic measurement (bedside monitor)
 * Length: at least 20 h, many 40 or more
-* Divided into files each containing 10 min of recorded 
+* Divided into files each containing 10 min of recorded
+
+| Type | Definition | 
+| ------ | ------ | 
+| qrs | ECG beat labels, all beats labelled normal) for all records |
+| al | annotations for alarms related to changes in the patient's status |
+| in | annotations related to changes in the functioning of the monitor) for all records after 055 |
+| abp | arterial blood pressure |
+| pap | pulmonary arterial pressure |
+| cvp | central venous pressure (Blutdruck vor dem rechten Vorhof Herzens in oberen Hohlvene |
+| ple | fingertip plethysmograph (Volumenschwankungen von Körperteilen / Organen graphisch registiert |
+
