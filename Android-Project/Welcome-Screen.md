@@ -1,11 +1,15 @@
 # Welcome Screen Patient
-## Options because is quiet long 
-* reduce text
-* split it on two screens
-* change font size
 
-## Improvements
-* Pop-up screen
+## Second version for text of patient 
+* not personal because don’t know the patients name yet
+* Anrede: Du oder Sie? 
+Willkommen bei PalliCare!
+Ich werde dir dabei helfen, deine Gesundheitsdaten aufzuzeichnen.
+Ich erfasse deine Gesundheitsdaten, damit ich dir Informationen über deine Gesundheit geben kann. 
+Du bekommst einen sofortigen Überblick über deine gemessenen Werte und deinen Gesundheitszustand.
+Auch kann ich im Notfall, falls es dir nicht gut gehen sollte, deine Familie kontaktieren.
+Durch dich kann ich auch anderen Menschen, die in einer ähnlichen Situation wie du sind, helfen. Ich kann deine gesammelten Daten zur Vorhersage des Gesundheitszustandes dieser Menschen nutzen. 
+Lass uns beginnen!  
 
 ## First version for text of patient 
 Hallo Patrick,
@@ -16,6 +20,12 @@ Du bekommst einen sofortigen Überblick über deine gemessenen Werte und deinen 
 Auch kann ich im Notfall, falls es dir nicht gut gehen sollte, deine Familie kontaktieren.
 Durch dich kann ich auch anderen Menschen, die in einer ähnlichen Situation wie du sind, helfen. Ich kann deine gesammelten Daten zur Vorhersage des Gesundheitszustandes dieser Menschen nutzen. 
 Lass uns beginnen!  
+
+## Improvements
+* reduce text
+* split it on two screens
+* change font size
+* Pop-up screen
 
 ## Important sentences/things
 * Die perfekte App, um …
