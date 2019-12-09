@@ -1,7 +1,7 @@
 **What we want to measure**
 * bmp (HR, contractions (beats) of heart per min)
 * Bloodpressure
-* Weight/body composition (body fat)
+* Weight/body composition (body water)
 * Blood sugar
 
 # Clinical database 
