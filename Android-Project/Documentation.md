@@ -12,7 +12,7 @@
 
 | Description | (use this as a template) |
 | ------ | ------ |
-| Primary author | Ulla Sternemann |
+| Primary author | your name |
 | External libraries used | ... |
 | Development history | ... |
 
