@@ -22,7 +22,7 @@
 | device_type | represents the type of a specific device (e.g. scale)|
 | measurement_scale| represents one measurement which is gathered by a scale (weight, fat, muscle, water), one measurement is related to one specific patient by a ForeignKey to the user_table|
 | measurement_bloodpressure| represents one measurement for bloodpressure, one measurement is related to one specific patient by a ForeignKey to the user_table |
-| Relationships | ... |
+| Relationships | user_types -> user: 1:n, user -> permission : 2x 1:n, user -> questionnaire : 1:n, questionnaire_types -> questionnaire 1:n, user -> measurement_scale: 1:n, user -> measurement_bloodpressure: 1:n, device -> user: 1:n, device_type -> device: 1:n | 
 
 ![dataScheme_v3](uploads/14566cd8ac68212c2267fb29243c0290/dataScheme_v3.png)
 
@@ -34,7 +34,26 @@
 | ------ | ------ |
 | changed table permission | the access-level of data is set by a ForeignKey to the permission_type-table |
 | added table permission_type |represents the access-level which is granted by a permission (0=removed 1=denied 2=requested 3=granted) |
-| Relationships | ... |
-| Constraints | ... |
+| Relationships | permission_types -> permission: 3x 1:n|
+| Constraints | permission_types (0 = denied, 1 = removed, 2=requested, 3=granted) ->referential integrity
+| |questionnaire (0=nothing, 1=slightly, 2=medium, 3=strong) ->check-constraint |
+
+**further attributes that should be constrained in the database**
+- specific "user_types" (NoK and Doctor) never should be able to get "permission_write = true" -> means if the "requester_id" is NoK or doctor only relations with "permission_write = false" are allowed
+-> check constraint with subquery is not supported
+-> trigger-function would probably a solution, but are really uncommon
+-> constraint needs to be set from application-site
+	
+- pre-defined tables "user_type" and "device_category" should never be touched after creation
+
+- specific "user_types" (NoK and Doctor) should not have database_entries for "measurements", "questionnaire" and "devices" data
+-> means for all "patient_id" fields only relations with "user_type = patient" are allowed
+
+**superuser**
+- should be able to read, change, add and delete data from the database
+- can be realised with another user_type "admin" which has all permissions and is related to every patient
+
+**additional settings table?**
+-> which devices are connected and which kind of measurement-attribute (weight, fat, muscle, water) is measured?
 
 ![dataScheme_v4](uploads/0147772bc5f5951e84d87015b9727a72/dataScheme_v4.png)
