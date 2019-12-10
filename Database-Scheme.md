@@ -37,9 +37,8 @@ below the image of the db-scheme there is a link provided to download the sql-sc
 | |device -> user: 1:n, 
 | |device_type -> device: 1:n
 
-![dataScheme_v3](uploads/14566cd8ac68212c2267fb29243c0290/dataScheme_v3.png)
-
-[dbSchemeScript_v3.sql](uploads/11deb2b996db758c0dd7bd9bf407ca1f/dbSchemeScript_v3.sql)
+![dataScheme_v1](uploads/20721fb34e0edefcd7f8c8ec3fc7231b/dataScheme_v1.png)
+[dbSchemeScript_v1.sql](uploads/5a26261fbbccf7c8723d8314742d44d1/dbSchemeScript_v1.sql)
 
 ### DB-Scheme-v2
 
@@ -67,5 +66,5 @@ below the image of the db-scheme there is a link provided to download the sql-sc
 - should be able to read, change, add and delete data from the database
 - can be realised with another user_type "admin" which has all permissions and is related to every patient
 
-![dataScheme_v4](uploads/0147772bc5f5951e84d87015b9727a72/dataScheme_v4.png)
-[dbSchemeScript_v4.sql](uploads/dcf8d7a78f5813633c1c9e52cb7b1b95/dbSchemeScript_v4.sql)
+![dataScheme_v2](uploads/2a733a1ad923b6883f3cf9873c0d8c80/dataScheme_v2.png)
+[dbSchemeScript_v2.sql](uploads/a3c391b658bd6030238a5b9ded63b488/dbSchemeScript_v2.sql)
