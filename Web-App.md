@@ -1,14 +1,31 @@
-### Backend Framework
- Description | Django is a python Web Framework that allows for quick development. Objects can be created from database entries and consumed by an API that serves a Frontend. The advantages of the framework include high performance, high security, scalability and versatility as well as a big community. |
-| ------ | ------ |
-| Primary author | Daniel Wagner |
-| External libraries used | https://www.digitalocean.com/community/tutorials/how-to-build-a-modern-web-application-to-manage-customer-information-with-django-and-react-on-ubuntu-18-04<br> **Django Restframework** is used to allow the react frontend to access the database. A REST API is used to manipulate Frontend elements<br> **Corsheaders** is used to allow the frontend application (browser) to make http requests to the Django Backend|
-| Development history | [Issue 151](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/151) created local test setup to check for conflicts between react and django before pushing the code onto the server.<br> **File structure for VS Code project:**<br>![Bildschirmfoto_vom_2019-12-07_10-20-33](uploads/c1888bc3adc714e84d58709dd5722f2e/Bildschirmfoto_vom_2019-12-07_10-20-33.png)|
+# General
+The purpose of the Web Application is to provide the medical staff with live information about the patients in a web browser. There should be an overview about the status of all the patients.
 
-### Frontend React App
 
-| Description | The Frontend uses a Javascript library called React. It abstracts and simplifies building userinterfaces. It is one of the most commonly used libraries / frameworks out there for Javascript Web Development. <br> The purpose of the app is to provide the doctor with an easy way of seeing the status of his patients. |
-| ------ | ------ |
-| Primary author | Daniel Wagner |
-| External libraries used | **Material Dashboard:** https://github.com/creativetimofficial/material-dashboard-react |
-| Development history | [Issue 116](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issues/116) ![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png) <br>Removed all components from dashboard template that aren't necessary. Copy pasted cards with headers and footer. |
+![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png)
+
+When clicking on a patients card a detailed view is shown.
+# Technology Stack
+## Frontend
+### React
+A very popular Javascript library. It greatly abstracts and simplifies building userinterfaces by allowing the project to be split up into individual components. React was mainly chosen because of it's wide userbase, great support and documentation by Facebook and prior experience building websites with it. Basically React is a very safe bet when it comes to Frontend development.
+
+The React components used are part of the open source [Material Dashboard React Template by Creative Tim](https://github.com/creativetimofficial/material-dashboard-react)
+
+#### Babel
+A compiler and syntax transformer for Javascript. It's main usage is to use newer syntax without waiting for browser support as the the compiled javascript becomes backwards compatible.
+
+#### Webpack
+
+## Backend
+### Django
+A popular python backend framework. It will be used to forward the status of the patients saved in the central databank to the Frontend. This is done through a REST API using HTTP requests. Later on Django might also modify database entries with changes the doctor wants to make. Django was chosen due to prior experience with the framework, great community support, reliability, security and performance. Mainly it forces you to stick with the "Django" way of handling things as opposed to frameworks like Flask that allow more freedom.
+
+#### Django RESTFRAMEWORK
+
+#### CORS Headers
+Is used to allow the frontend application (browser) to make http requests to the Django Backend
+
+# Project File structure
+
+# Deployment
