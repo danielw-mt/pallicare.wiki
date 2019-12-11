@@ -9,9 +9,10 @@ shows also the transitions between screens (e.g. what happens if buttons are cli
 and same thing as pdf, in case someone needs it: 
 [app_screens_2019-11-19.pdf](uploads/7035b7a014466ba4dadf38cfa911e5d1/app_screens_2019-11-19.pdf)
 # Open Scale and Bluetooth
-**Basic overview** of what components of the [Openscale Project ](https://github.com/oliexdev/openScale)can be used for integrating a bluetooth scale into a digital health project.<br>![Openscale](uploads/9c291aaad139afc3ab5218ac2e81a223/Openscale.png)<br> The project is split into logic and gui. Except for the MainActivity all classes and methods used are from the core folder. Open Scales drivers (BluetoothBeurerSanitas.java and BluetoothCommunication.java) brought the biggest value to our project. 
-All the libraries used are added to the build.gradle (Module:app) file. In the build.gradle(Project:android_app) file maven (a repository search engine) and jitpack (an Android package repository) are added so external dependencies can be imported.
+**Basic overview** of what components of the [Openscale Project ](https://github.com/oliexdev/openScale)can be used for integrating a bluetooth scale into a digital health project.<br>![Openscale](uploads/9c291aaad139afc3ab5218ac2e81a223/Openscale.png)<br> The project is split into core ( = logic) and gui. Except for the MainActivity all classes and methods used are from the core folder. The Open Scale drivers (BluetoothBeurerSanitas.java and BluetoothCommunication.java) brought the biggest value to our project. <br>
+All the external libraries used are added to the build.gradle (Module:app) file. In the build.gradle(Project:android_app) file maven (a repository search engine) and jitpack (an Android package repository) are added so external dependencies can be imported.
 
+**External libraries used**
 * ['com.github.weliem:blessed-android:0.10'](https://github.com/weliem/blessed-android) This is a library that makes working with BLE easy. The standard implementation of Androids BLE is tedious when it comes to threading. Blessed also provides higher abstraction so BLE connections can be handled with less code.
 * ['com.jakewharton.timber:timber:4.7.1'](https://github.com/JakeWharton/timber) This library makes debugging much easier. In Openscale this is used for every debug statement and replacing those with the default `Log.d("tag","msg")` would be a hassle.
 # Activities 
