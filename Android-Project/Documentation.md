@@ -8,7 +8,8 @@ shows also the transitions between screens (e.g. what happens if buttons are cli
 
 and same thing as pdf, in case someone needs it: 
 [app_screens_2019-11-19.pdf](uploads/7035b7a014466ba4dadf38cfa911e5d1/app_screens_2019-11-19.pdf)
-
+# Open Scale and Bluetooth
+** Basic overview ** of what components of the [Openscale Project ](https://github.com/oliexdev/openScale)can be used.<br>![Openscale](uploads/9de62872d8fe45c43dfc65e57bccc408/Openscale.png)
 
 # Activities 
 
