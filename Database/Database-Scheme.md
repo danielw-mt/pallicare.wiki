@@ -67,4 +67,4 @@ below the image of the db-scheme there is a link provided to download the sql-sc
 - can be realised with another user_type "admin" which has all permissions and is related to every patient
 
 ![dataScheme_v2](uploads/2a733a1ad923b6883f3cf9873c0d8c80/dataScheme_v2.png)
-[dbSchemeScript_v2.sql](uploads/a3c391b658bd6030238a5b9ded63b488/dbSchemeScript_v2.sql)
+[dbSchemeScript_v2.sql](uploads/5adc5f4ed02a2b5354453a1dae1dde28/dbSchemeScript_v2.sql)
