@@ -50,6 +50,10 @@ Additional permission requests (these permissions are requested in the activity 
 * ACCESS_FINE_LOCATION: we need that for bluetooth
 * BLUETOOTH: 
 
+Permissions are split in "normal permissions", "signature permissions" and "dangerous permissions" and for each of these cases the permission handling should differ. 
+If the app uses "dangerous" permissions, the user must explicitly grant them on runtime. Permissions are ranked as dangerous if they allow the app to use private data and resources from the user or if they could potentially affect the users stored data or other apps. 
+[link to more detailed explanation](https://developer.android.com/guide/topics/permissions/overview.html#dangerous_permissions)
+
 Each time the app starts permissions are checked and the requested if they are not granted. 
 Permission checks and requests are performed in the Splash Screen (after the initial welcome screen). 
 Permission requests are performed subsequently to give the user enough time to read through the explanation, the splash screen is held until the permission requests are completed, the app does not continue to run in the backgound while permissions are requested (which is not actually intended in Android). 
