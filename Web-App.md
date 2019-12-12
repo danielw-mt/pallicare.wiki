@@ -58,9 +58,9 @@ fetchPatients(){
 
 # Development
 For Development a test account for the doctor is created: <br>
-Username: doctor
-E-mail: doctor@palliative_care_unit.com
-Password: ineedadoctortobringmebacktolife
+Username: doctor <br>
+E-mail: doctor@palliative_care_unit.com <br>
+Password: ineedadoctortobringmebacktolife <br>
 
 
 # Deployment
