@@ -7,25 +7,53 @@ The purpose of the Web Application is to provide the medical staff with live inf
 When clicking on a patients card a detailed view is shown.
 # Technology Stack
 ![Wiki_Doku](uploads/7a5202830d8a448d6b4651c3afc81de8/Wiki_Doku.png)
-## Frontend
-### React
+## React with Node Package Manager 6.12.0^
 A very popular Javascript library. It greatly abstracts and simplifies building userinterfaces by allowing the project to be split up into individual components. React was mainly chosen because of it's wide userbase, great support and documentation by Facebook and prior experience building websites with it. Basically React is a very safe bet when it comes to Frontend development.
 
 The React components used are part of the open source [Material Dashboard React Template by Creative Tim](https://github.com/creativetimofficial/material-dashboard-react)
 
-#### Babel
+### Babel
 A compiler and syntax transformer for Javascript. It's main usage is to use newer syntax without waiting for browser support as the the compiled javascript becomes backwards compatible.
 
-#### Webpack
+### Webpack
+The go to module bundler for frontend applications
 
-## Backend
-### Django
+### Bower 
+Manages imported library components to keep them up to date
+
+## Django with Python 3.7
 A popular python backend framework. It will be used to forward the status of the patients saved in the central databank to the Frontend. This is done through a REST API using HTTP requests. Later on Django might also modify database entries with changes the doctor wants to make. Django was chosen due to prior experience with the framework, great community support, reliability, security and performance. Mainly it forces you to stick with the "Django" way of handling things as opposed to frameworks like Flask that allow more freedom.
 
-#### Django RESTFRAMEWORK
+### Package Management
+Any python environment management tool supporting pip should (pipenv, virtualenv)
 
-#### CORS Headers
-Is used to allow the frontend application (browser) to make http requests to the Django Backend
+
+# Code
+## Frontend
+The index.js file is the entry point loading the Admin.js layout. This layout puts all Navigation aspects and the patient Dashboard on screen. 
+
+**Dashboard.js**<br>
+This view fetches all patient data as JSON object from the backend and maps it into JSX. The whole view consists of a GridContainer. Inside the grid container a patient card is created for every patient inside the JSON object. Conditional rendering allows the cards to appear in a color depending on the state of the patient.
+
+Example of how to fetch JSON Data from the backend and save it into the state of the React Component:
+```javascript
+fetchPatients(){
+        Axios.get('http://localhost:8000/sendjson/') 
+        .then(res => {
+          console.log(res);
+          this.setState({patients: res.data});
+        });
+ }
+ ```
+
+### Libraries used inside React
+* **Axios:** Package for making asynchronous API requests. It has many advantages compared to the stock fetch method
+
+## Backend
+
+### Libraries used inside Django
+* **Django Rest Framework:** Used to provide JSON Responses
+* **Cors Headers:** Is used to allow the frontend application (browser) to make http requests to the Django Backend. The browser should also have a plugin (like CorsE) allowing it to disable cross origin checking during development.
 
 # Project File structure
 
