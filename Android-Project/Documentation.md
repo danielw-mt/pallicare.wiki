@@ -51,7 +51,7 @@ Additional permission requests (these permissions are requested in the activity 
 * BLUETOOTH: 
 
 Permissions are split in "normal permissions", "signature permissions" and "dangerous permissions" and for each of these cases the permission handling should differ. 
-If the app uses "dangerous" permissions, the user must explicitly grant them on runtime. Permissions are ranked as dangerous if they allow the app to use private data and resources from the user or if they could potentially affect the users stored data or other apps. 
+If the app uses "dangerous" permissions, the user must explicitly grant them on runtime. Permissions are ranked as dangerous if they allow the app to use private data and resources from the user or if they could potentially affect the users stored data or other apps.  
 [link to more detailed explanation](https://developer.android.com/guide/topics/permissions/overview.html#dangerous_permissions)
 
 Each time the app starts permissions are checked and the requested if they are not granted. 
