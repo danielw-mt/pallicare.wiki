@@ -38,3 +38,19 @@ All the external libraries used are added to the build.gradle (Module:app) file.
 
 ### ContactCardViewHolder
 Used library for round imageViews: https://github.com/hdodenhof/CircleImageView
+
+# Permission handling
+
+Initial permission requests (user is asked at runtime):
+* CALL_PHONE: to allow the app to call a someone (previously stored number of nok, no access to the normal phone contacts) from the emergency screen 
+* STORAGE_READ: 
+* STORAGE_WRITE: 
+
+Additional permission requests (these permissions are requested in the activity that needs them)
+* ACCESS_FINE_LOCATION: we need that for bluetooth
+* BLUETOOTH: 
+
+Each time the app starts permissions are checked and the requested if they are not granted. 
+Permission checks and requests are performed in the Splash Screen (after the initial welcome screen). 
+Permission requests are performed subsequently to give the user enough time to read through the explanation, the splash screen is held until the permission requests are completed, the app does not continue to run in the backgound while permissions are requested (which is not actually intended in Android)
+
