@@ -56,4 +56,11 @@ fetchPatients(){
 * **Django Rest Framework:** Used to provide JSON Responses
 * **Cors Headers:** Is used to allow the frontend application (browser) to make http requests to the Django Backend. The browser should also have a plugin (like CorsE) allowing it to disable cross origin checking during development.
 
+# Development
+For Development a test account for the doctor is created: <br>
+Username: doctor
+E-mail: doctor@palliative_care_unit.com
+Password: ineedadoctortobringmebacktolife
+
+
 # Deployment
