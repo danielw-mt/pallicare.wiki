@@ -36,15 +36,15 @@ https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issue
 | Project slide | cell |
 
 ### Sprint Reviews
-[Sprint Review 1](sprint_reviews/sprint_review_1) <br>
-[Sprint Review 2](sprint_reviews/sprint_review_2) <br>
-[Sprint Review 3](sprint_reviews/sprint_review_3) <br>
+[Sprint Review 1](Sprint Reviews/sprint_review_1) <br>
+[Sprint Review 2](Sprint Reviews/sprint_review_2) <br>
+[Sprint Review 3](Sprint Reviews/sprint_review_3) <br>
 
 ### DTA Results
 [Business model canvas](dta_results/business_model_canvas)
 
-### Documentation
-[Literature research](Literature_research)
+### Literature Research
+[Literature research](Literature Research)
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
