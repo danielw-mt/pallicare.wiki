@@ -44,7 +44,7 @@ https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issue
 [Business model canvas](dta_results/business_model_canvas)
 
 ### Documentation
-[Literature research](documentation/literature_research)
+[Literature research](Literature_research)
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
