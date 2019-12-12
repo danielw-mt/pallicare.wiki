@@ -42,17 +42,20 @@ Used library for round imageViews: https://github.com/hdodenhof/CircleImageView
 # Permission handling
 
 Initial permission requests (user is asked at runtime):
-* CALL_PHONE: to allow the app to call a someone (previously stored number of nok, no access to the normal phone contacts) from the emergency screen 
-* STORAGE_READ: 
-* STORAGE_WRITE: 
+* CALL_PHONE (dangerous): to allow the app to call a someone (previously stored number of nok, no access to the normal phone contacts) from the emergency screen 
+* READ_EXTERNAL_STORAGE (dangerous): 
+* WRITE_EXTERNAL_STORAGE (dangerous): 
 
 Additional permission requests (these permissions are requested in the activity that needs them)
-* ACCESS_FINE_LOCATION: we need that for bluetooth
-* BLUETOOTH: 
+* ACCESS_FINE_LOCATION (dangerous): we need that for bluetooth
+* BLUETOOTH (normal): to connect paired bluetooth devices
+* BLUETOOTH_ADMIN (normal): discover and pair bluetooth devices
 
 Permissions are split in "normal permissions", "signature permissions" and "dangerous permissions" and for each of these cases the permission handling should differ. 
 If the app uses "dangerous" permissions, the user must explicitly grant them on runtime. Permissions are ranked as dangerous if they allow the app to use private data and resources from the user or if they could potentially affect the users stored data or other apps.  
-[link to more detailed explanation](https://developer.android.com/guide/topics/permissions/overview.html#dangerous_permissions)
+[link to more detailed explanation](https://developer.android.com/guide/topics/permissions/overview.html#dangerous_permissions)  
+you can look up which permissions are dangerous [here](https://developer.android.com/reference/android/Manifest.permission)  
+Since most of the permissions needed for the app are ranked as dangerous, all of them are requested at runtime. The runtime permission checks include a detailed explanation for the user which tells the user in detail why this permission is required. The bluetooth permission is ranked as normal, but we want to inform the user about why the app needs bluetooth as well, so this one is requested on runtime too.
 
 Each time the app starts permissions are checked and the requested if they are not granted. 
 Permission checks and requests are performed in the Splash Screen (after the initial welcome screen). 
