@@ -26,8 +26,9 @@ A popular python backend framework. It will be used to forward the status of the
 
 ### Package Management
 Any python environment management tool supporting pip should (pipenv, virtualenv)
-
-
+--------
+# Project File Structure
+----------------
 # Code
 ## Frontend
 The index.js file is the entry point loading the Admin.js layout. This layout puts all Navigation aspects and the patient Dashboard on screen. 
@@ -54,7 +55,5 @@ fetchPatients(){
 ### Libraries used inside Django
 * **Django Rest Framework:** Used to provide JSON Responses
 * **Cors Headers:** Is used to allow the frontend application (browser) to make http requests to the Django Backend. The browser should also have a plugin (like CorsE) allowing it to disable cross origin checking during development.
-
-# Project File structure
 
 # Deployment
