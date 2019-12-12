@@ -6,6 +6,7 @@ The purpose of the Web Application is to provide the medical staff with live inf
 
 When clicking on a patients card a detailed view is shown.
 # Technology Stack
+![Wiki_Doku](uploads/7a5202830d8a448d6b4651c3afc81de8/Wiki_Doku.png)
 ## Frontend
 ### React
 A very popular Javascript library. It greatly abstracts and simplifies building userinterfaces by allowing the project to be split up into individual components. React was mainly chosen because of it's wide userbase, great support and documentation by Facebook and prior experience building websites with it. Basically React is a very safe bet when it comes to Frontend development.
