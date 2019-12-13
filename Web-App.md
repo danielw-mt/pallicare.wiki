@@ -28,7 +28,11 @@ A popular python backend framework. It will be used to forward the status of the
 Any python environment management tool supporting pip should (pipenv, virtualenv)
 --------
 # Project File Structure
-----------------
+
+# Configuration
+## Django Settings
+'rest_framework', 'knox' and all created applications (e.g. patients) are added to INSTALLED_APPS
+--------
 # Code
 ## Frontend
 The index.js file is the entry point loading the Admin.js layout. This layout puts all Navigation aspects and the patient Dashboard on screen. 
@@ -56,6 +60,59 @@ fetchPatients(){
 * **Django Rest Framework:** Used to provide JSON Responses
 * **Cors Headers:** Is used to allow the frontend application (browser) to make http requests to the Django Backend. The browser should also have a plugin (like CorsE) allowing it to disable cross origin checking during development.
 
+**models.py:** <br>saves database entry as Django model. A patients name, status and the last time the entry was modified get saved.
+```python
+class Patient(models.Model):
+    first_name = models.CharField(max_length=30)
+    last_name = models.CharField(max_length=30)
+    last_update = models.DateTimeField(auto_now=True) #everytime object is accessed timestamp is auto updated
+    StatusType = models.TextChoices('StatusType','good medium bad')
+    patient_status = models.CharField(blank=False,max_length=6, choices=StatusType.choices)
+```
+**serializers.py**: <br>using a ModelSerializer from rest_framwork to turn a models into JSON objects that can be used by the API
+
+**api.py:**<br>used to create CRUD api. Patients can be created with POST request and read with GET. UPDATE and DELETE are of course also possible.
+
+Example of adding a user:<br>
+POST request to domain.com/api/patients/
+```JSON
+{
+	"first_name":"Peter",
+	"last_name":"Müller",
+	"patient_status":"bad"
+}
+```
+
+GET request to domain.com/api/patients/
+```JSON
+[
+    {
+        "id": 1,
+        "first_name": "daniel",
+        "last_name": "wagner",
+        "last_update": null,
+        "patient_status": "bad"
+    },
+    {
+        "id": 3,
+        "first_name": "Peter",
+        "last_name": "Müller",
+        "last_update": "2019-12-13T22:10:49.085026Z",
+        "patient_status": "bad"
+    }
+]
+```
+Individual patients can be accessed with their id:<br>
+GET request to domain.com/api/patients/3/
+```JSON
+{
+    "id": 3,
+    "first_name": "Peter",
+    "last_name": "Müller",
+    "last_update": "2019-12-13T22:10:49.085026Z",
+    "patient_status": "bad"
+}
+```
 # Development
 SuperUser account: pallicare_admin <br>
 SuperUser e-mail: dan.wagner@fau.de <br>
