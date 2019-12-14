@@ -129,7 +129,7 @@ SuperUser password: e§?Hm4F/#al2 <br>
 For Development a test account for the doctor is created: <br>
 Username: doctor <br>
 E-mail: doctor@palliative_care_unit.com <br>
-Password: ineedadoctortobringmebacktolife <br>
+Password: k6"_0h/E#M1 <br>
 
 
 # Deployment
