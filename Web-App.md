@@ -13,7 +13,7 @@ A very popular Javascript library. It greatly abstracts and simplifies building 
 The React components used are part of the open source [Material Dashboard React Template by Creative Tim](https://github.com/creativetimofficial/material-dashboard-react)
 
 ### Redux
-Managing global application state for authentication etc.
+Managing global application state for authentication etc. <br> If server data is updated the whole webpage state is changed.
 
 ### Babel
 A compiler and syntax transformer for Javascript. It's main usage is to use newer syntax without waiting for browser support as the the compiled javascript becomes backwards compatible.
@@ -23,6 +23,10 @@ The go to module bundler for frontend applications
 
 ### Bower 
 Manages imported library components to keep them up to date
+
+### React alerts: 
+https://github.com/schiehll/react-alert <br>
+For displaying custom alerts to user. E.g. "patient data was entered incorrectly"
 
 ## Django with Python 3.7
 A popular python backend framework. It will be used to forward the status of the patients saved in the central databank to the Frontend. This is done through a REST API using HTTP requests. Later on Django might also modify database entries with changes the doctor wants to make. Django was chosen due to prior experience with the framework, great community support, reliability, security and performance. Mainly it forces you to stick with the "Django" way of handling things as opposed to frameworks like Flask that allow more freedom.
@@ -63,13 +67,13 @@ fetchPatients(){
 * **Django Rest Framework:** Used to provide JSON Responses
 * **Cors Headers:** Is used to allow the frontend application (browser) to make http requests to the Django Backend. The browser should also have a plugin (like CorsE) allowing it to disable cross origin checking during development.
 
-**models.py:** <br>saves database entry as Django model. A patients name, status and the last time the entry was modified get saved.
+**models.py:** <br>saves database entry as Django model. A patients name, status and the last time the entry was modified get saved. The status novel means that the system did not assign the patient a status and the patient was merely added to the database.
 ```python
 class Patient(models.Model):
     first_name = models.CharField(max_length=30)
     last_name = models.CharField(max_length=30)
     last_update = models.DateTimeField(auto_now=True) #everytime object is accessed timestamp is auto updated
-    StatusType = models.TextChoices('StatusType','good medium bad')
+    StatusType = models.TextChoices('StatusType','good medium bad novel')
     patient_status = models.CharField(blank=False,max_length=6, choices=StatusType.choices)
 ```
 **serializers.py**: <br>using a ModelSerializer from rest_framwork to turn a models into JSON objects that can be used by the API
