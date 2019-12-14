@@ -12,6 +12,9 @@ A very popular Javascript library. It greatly abstracts and simplifies building 
 
 The React components used are part of the open source [Material Dashboard React Template by Creative Tim](https://github.com/creativetimofficial/material-dashboard-react)
 
+### Redux
+Managing global application state for authentication etc.
+
 ### Babel
 A compiler and syntax transformer for Javascript. It's main usage is to use newer syntax without waiting for browser support as the the compiled javascript becomes backwards compatible.
 
