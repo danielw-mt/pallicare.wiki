@@ -123,7 +123,7 @@ GET request to domain.com/api/patients/3/
 # Development
 SuperUser account: pallicare_admin <br>
 SuperUser e-mail: dan.wagner@fau.de <br>
-SuperUser password: e§?Hm4F/#al2 <br>
+SuperUser password: admin <br>
 
 
 For Development a test account for the doctor is created: <br>
