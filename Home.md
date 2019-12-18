@@ -31,7 +31,7 @@ https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/issue
 ### Presentations
 | Presentation | File |
 | ------ | ------ |
-| Midsemester presentation | [Midsemester_Presentation_PalliCare.pptx](uploads/79a0804b304cbc49cc192942251e01ea/Midsemester_Presentation_PalliCare.pptx)|
+| Midsemester presentation | [Midsemester_Presentation_PalliCare.pptx](uploads/7b50094464b7158ebdcaf9b21eed3a55/Midsemester_Presentation_PalliCare.pptx)|
 | Pitch | cell | 
 | Project slide | cell |
 
