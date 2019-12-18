@@ -28,7 +28,7 @@
     * Medical qualified person: makes 3 more questions with same choices as in the MIDOS (extended MIDOS)
     * IOPS is international (Palliative outcome scale) 
   * idea: think about integrating emergency call services (Hausnotrufdienst, Rotes Kreuz, …) in the region  
--> the patient clicks a button and the emergency call service gets an alert and then they call the patient, if nobody answers the phone, they will go there and check on the patient (or maybe call an ambulance)
+-> the patient clicks a button and the emergency call service gets an alert and then they call the patient, if nobody answers the phone, they will go there and check on the patient or will call a deposited contact (neighobour, nok)  (or maybe call an ambulance)
   * if the questionnaire is filled out by someone else who is somehow medical staff or medically qualified there should be follow-up questions (like overburdening of the family)
   * our system makes communication and interaction with the patient possible (which is one big advantage of our system) with the individual feedback and the emergency call functionality  
 -> integration video calls would be a possibility to further improve this <p>
@@ -37,11 +37,15 @@
   * who much water the patient drinks (<500ml, 500 ml – 1 l, 1 l – 1,5 l, …., >2 l, and “I don’t know” should also be possible) <p>
 
 * Doctor’s web app
-  * green, yellow, red cards only with name  -> what should happen after the doctor clicks on one of these cards?  -> all parameters, the critical ones first and the other ones below, additional information (name, age, gender, diagnosis)
+  * green, yellow, red cards only with name  -> what should happen after the doctor clicks on one of these cards?  -> all parameters, the critical ones first and the other ones below,  
+  * additional information: name, age, gender, address, date of birth, diagnosis, also info which doctor added him/herself, relevant secondary diagnosis
   * if the doctor look at one patient’s data, it should still be possible to see if the condition of another patient changes/gets critical, so that the doctor doesn’t miss that
-  * there should be a possibility for data input from the doctor and that data should also be displayed for each patient (after the doctor selects one patient in the overview screen) <p>
+  * while in a view with one patient, doctor should also see when other patient cards get red (alarm) 
+  * there should be a possibility for data input from the doctor and that data should also be displayed for each patient (after the doctor selects one patient in the overview screen)
+  * want to talk to them --> Video App Call from SAPV Team <p>
 
 * Is PalliCare a registered trademark? Are we allowed to use it? <p>
+* PalliDoc (they enable interaction) --> for palliative providers to manage that 
 
 
 ## 2019-11-25
