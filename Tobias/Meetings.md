@@ -4,7 +4,7 @@
 
 * Publication 
   * 2 Abstracts (one for the UX study and one for the data analysis) -> maybe [EAPC (European Association of Palliative Care), 2021 in Helsinki](https://www.eapc-2021.org/) (submission for 2020 is already closed)
-  * 1 Paper with both UX study and data analysis -> Palliative Medicine, Palliative Care, Zeitschrift für Palliativmedizin ?
+  * 1 Paper with both UX study and data analysis -> Palliative Medicine, Palliative Care, Zeitschrift für Palliativmedizin,Palliative Supportive Care ?
   * Are there any requirements regarding the journal? Impact factor, peer reviewed? <p>
 
 * UX Study
@@ -15,7 +15,10 @@
 
 * Data Analysis
   * new dataset with psychometric data gathered over time -> analyze the progression of the symptoms 
-  * psychometric dataset -> predict needed nursing care level 
+  * psychometric dataset -> predict needed nursing care level in the e.g. next 5 month 
+    * logistic regression with rule mining
+    * cross-sectional correlation
+    * predict with the same rule mining approach and predict progressions 
   * predict dehydration level based on scale data <p>
 
 * App
