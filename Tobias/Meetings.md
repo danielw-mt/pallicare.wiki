@@ -19,6 +19,14 @@
   * predict dehydration level based on scale data <p>
 
 * App
+  * MIDOS: 
+    * How will it be managed with the input of the two more sufferings?
+    * Patient has to reenter their sufferings each time (headache, ...)
+    * Or the old sufferings are saved and next time patients can select them? 
+      * yes, this works --> should be displayed again
+      * but don't showing result from last time 
+    * Medical qualified person: makes 3 more questions with same choices as in the MIDOS (extended MIDOS)
+    * IOPS is international (Palliative outcome scale) 
   * idea: think about integrating emergency call services (Hausnotrufdienst, Rotes Kreuz, …) in the region  
 -> the patient clicks a button and the emergency call service gets an alert and then they call the patient, if nobody answers the phone, they will go there and check on the patient (or maybe call an ambulance)
   * if the questionnaire is filled out by someone else who is somehow medical staff or medically qualified there should be follow-up questions (like overburdening of the family)
