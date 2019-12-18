@@ -1,5 +1,41 @@
 # Meetings with Tobias - Notes
 
+## 2019-12-16
+
+* Publication 
+  * 2 Abstracts (one for the UX study and one for the data analysis) -> maybe [EAPC (European Association of Palliative Care), 2021 in Helsinki](https://www.eapc-2021.org/) (submission for 2020 is already closed)
+  * 1 Paper with both UX study and data analysis -> Palliative Medicine, Palliative Care, Zeitschrift für Palliativmedizin ?
+  * Are there any requirements regarding the journal? Impact factor, peer reviewed? <p>
+
+* UX Study
+  * ~ 10 participants (Tobias said that it shouldn’t be a problem to find 10 people)
+  * we need an ethics approval, but that shouldn’t be a problem (according to Tobias), deadline for the application is 21.01.2020 and we would get the approval on 4./5.02.2020, [more information here](https://www.ethikkommission.fau.de/wegweiser-zur-antragstellung/)
+  * Tobias invited us to a meeting of the “Forschungswerkstatt” (13.01.2020) of the palliative care department, with Maria, they can give us information about how to interview participants, how to create questionnaires, … 
+  * getting more scales so that more patients can use the scale (Tobias offered to buy them, or we buy them ourselves) <p>
+
+* Data Analysis
+  * new dataset with psychometric data gathered over time -> analyze the progression of the symptoms 
+  * psychometric dataset -> predict needed nursing care level 
+  * predict dehydration level based on scale data <p>
+
+* App
+  * idea: think about integrating emergency call services (Hausnotrufdienst, Rotes Kreuz, …) in the region  
+-> the patient clicks a button and the emergency call service gets an alert and then they call the patient, if nobody answers the phone, they will go there and check on the patient (or maybe call an ambulance)
+  * if the questionnaire is filled out by someone else who is somehow medical staff or medically qualified there should be follow-up questions (like overburdening of the family)
+  * our system makes communication and interaction with the patient possible (which is one big advantage of our system) with the individual feedback and the emergency call functionality  
+-> integration video calls would be a possibility to further improve this <p>
+
+* Manual input
+  * who much water the patient drinks (<500ml, 500 ml – 1 l, 1 l – 1,5 l, …., >2 l, and “I don’t know” should also be possible) <p>
+
+* Doctor’s web app
+  * green, yellow, red cards only with name  -> what should happen after the doctor clicks on one of these cards?  -> all parameters, the critical ones first and the other ones below, additional information (name, age, gender, diagnosis)
+  * if the doctor look at one patient’s data, it should still be possible to see if the condition of another patient changes/gets critical, so that the doctor doesn’t miss that
+  * there should be a possibility for data input from the doctor and that data should also be displayed for each patient (after the doctor selects one patient in the overview screen) <p>
+
+* Is PalliCare a registered trademark? Are we allowed to use it? <p>
+
+
 ## 2019-11-25
 
 
