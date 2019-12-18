@@ -2,4 +2,4 @@
 
 [2019-11-21.pptx](uploads/f709963c83e732d4e4d01e13c48ff356/2019-11-21.pptx)
 
-[Midsemester_Presentation_PalliCare.pptx](uploads/f1a8725ab1feddd4bc05a20f3839e700/Midsemester_Presentation_PalliCare.pptx)
+[Midsemester_Presentation_PalliCare.pptx](uploads/7b50094464b7158ebdcaf9b21eed3a55/Midsemester_Presentation_PalliCare.pptx)
