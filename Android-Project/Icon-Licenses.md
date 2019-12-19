@@ -1,1 +1,1 @@
-k
+([material-design-icons](https://github.com/google/material-design-icons/blob/master/LICENSE (Last accessed 19.12.19))
