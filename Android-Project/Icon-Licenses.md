@@ -6,4 +6,4 @@
 
 ![image](uploads/4f8d5502a8fc47282be7fd692ec0d2ad/image.png)
 
-[Source] (https://www.apache.org/licenses/LICENSE-2.0.html (Last accessed  19.12.19)
+([Source](https://www.apache.org/licenses/LICENSE-2.0.html (Last accessed  19.12.19))
