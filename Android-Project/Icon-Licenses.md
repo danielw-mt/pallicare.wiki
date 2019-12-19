@@ -1,1 +1,9 @@
-([material-design-icons](https://github.com/google/material-design-icons/blob/master/LICENSE (Last accessed 19.12.19))
+# Material IO Icons
+([material-design-icons](https://github.com/google/material-design-icons/blob/master/LICENSE (Last accessed 19.12.19)))
+* google/material-design-icons is licensed under the **Apache License 2.0**
+* A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+
+![image](uploads/b8b50b7024939668cc4fb6a97bda71bd/image.png)
+
+![image](uploads/4f8d5502a8fc47282be7fd692ec0d2ad/image.png)
+([Source] (https://www.apache.org/licenses/LICENSE-2.0.html (Last accessed  19.12.19))
