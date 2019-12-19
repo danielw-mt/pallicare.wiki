@@ -6,10 +6,10 @@
 
 ![image](uploads/4f8d5502a8fc47282be7fd692ec0d2ad/image.png)
 
-([Apache](https://www.apache.org/licenses/LICENSE-2.0.html)(Last accessed  19.12.19))
+([Apache](https://www.apache.org/licenses/LICENSE-2.0.html (Last accessed  19.12.19))
 
 # [Iconfinder](https://www.iconfinder.com/ (Stand 19.12.2019))
 
 ![image](uploads/7a60946ca88711509b55d1a31204f36d/image.png)
 
-([Iconfinder](https://www.iconfinder.com/icons/81002/blood_pressure_icon)(Last accessed 2019-12-19))
+([Iconfinder](https://www.iconfinder.com/icons/81002/blood_pressure_icon (Last accessed 2019-12-19))
