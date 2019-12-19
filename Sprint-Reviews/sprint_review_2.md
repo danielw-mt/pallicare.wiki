@@ -16,7 +16,7 @@
 * Study also SAPV Team Fürth 
 * Future: Service with maintenance 
 
-
+* Looking at **PalliDoc** (https://www.pallidoc.de/)
 * Critical values --> must be set in consultation with the doctor, i.e. individually by the doctor 
 * Is done with SAPV Team and physician during initial setup 
 * Min Systolic and Diastolic and Max also display and can also be set individually 
