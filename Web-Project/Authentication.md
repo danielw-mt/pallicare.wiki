@@ -1,1 +1,37 @@
-To ensure optimal security JSON Web Token Authentication (JWT) is used
+## JWT
+To ensure optimal security JSON Web Token Authentication is used. These tokens are cryptographically signed and can't be modified once sent from the server. 
+
+## Backend setup
+Our complete REST API is protected by JWTs. Only authenticated users can get JSON Responses with data from /api/patients for example. In Django the [djangorestframework-jwt](https://jpadilla.github.io/django-rest-framework-jwt/) library is used. It ensures that all views and viewsets of the application are protected by default as can be seen by this setting in settings.py in the base app:
+
+```python 
+REST_FRAMEWORK = {
+    'DEFAULT_PERMISSION_CLASSES': (
+        'rest_framework.permissions.IsAuthenticated',
+    ),
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework_jwt.authentication.JSONWebTokenAuthentication',
+    ]
+}
+``
+Of course this setting can be overwritten in the individual views with rest_framework.permission or rest_framwork.authentication.
+
+
+The urls for JWT generation, refreshing and verification are stored in urls.py of the accounts app:
+```python
+urlpatterns = [
+    url(r'^auth/', obtain_jwt_token),
+    url(r'^refresh/', refresh_jwt_token),
+    url(r'^verify/', verify_jwt_token),
+]
+```
+
+
+## Accessing the Patients API
+First a request to /auth/ is made to obtain a token. This token then lasts 10 minutes. When /api/patients should be accessed the following HTTP Header needs to be included for the GET request to be made:
+```HTTP
+Authorization: JWT <Token> (without < >)
+```
+
+## Expiration
+TODO: This is set to 10 minutes. If the page isn't being used for 10 minutes the signature expires and the patient data cannot be accessed anymore for security any privacy reasons. This can be changed in the settings menu of the web app.
