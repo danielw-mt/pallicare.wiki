@@ -1,0 +1,1 @@
+To ensure optimal security JSON Web Token Authentication (JWT) is used
