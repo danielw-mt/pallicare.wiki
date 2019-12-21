@@ -1,5 +1,5 @@
 ## JWT
-To ensure optimal security JSON Web Token Authentication is used. These tokens are cryptographically signed and can't be modified once sent from the server. 
+To ensure optimal security JSON Web Token Authentication is used. These tokens are cryptographically signed and can't be modified once sent from the server. The idea behind them is that they automatically expire after a set time. This ensures security and is used for Single-Sign-On systems for example.
 
 ## Backend setup
 Our complete REST API is protected by JWTs. Only authenticated users can get JSON Responses with data from /api/patients for example. In Django the [djangorestframework-jwt](https://jpadilla.github.io/django-rest-framework-jwt/) library is used. It ensures that all views and viewsets of the application are protected by default as can be seen by this setting in settings.py in the base app:
@@ -13,11 +13,12 @@ REST_FRAMEWORK = {
         'rest_framework_jwt.authentication.JSONWebTokenAuthentication',
     ]
 }
-``
+```
 Of course this setting can be overwritten in the individual views with rest_framework.permission or rest_framwork.authentication.
 
 
 The urls for JWT generation, refreshing and verification are stored in urls.py of the accounts app:
+
 ```python
 urlpatterns = [
     url(r'^auth/', obtain_jwt_token),
