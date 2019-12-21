@@ -1,4 +1,20 @@
 # Project Palliative-Care 
+# Wiki Overview
+*  Android Project
+    * [Android Version](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Android-Project/Android-Version)
+    * [Display biometric and psychometric Data](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Android-Project/Display-biometrical-and-psychometrical-data)
+* Certification medical device
+* Database
+* Datasets
+* Design Guidelines
+* ...
+* Web Project
+   * [About](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Web-Project/About)
+   * [Authentication](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Web-Project/Authentication)
+   * [REST API](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Web-Project/REST-API)
+   * [React GUI](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Web-Project/React-GUI)
+   * [Technology Stack](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Web-Project/Technoloy-Stack)
+
 ## Team picture and logo
 
 | Team | Logo | Logo Partner |
