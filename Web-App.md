@@ -2,11 +2,10 @@
 The purpose of the Web Application is to provide the medical staff with live information about the patients in a web browser. There should be an overview about the status of all the patients.
 
 
-![Bildschirmfoto_vom_2019-12-05_20-11-47](uploads/b1a5ca46db1cc6ecfa981fc806b2ebff/Bildschirmfoto_vom_2019-12-05_20-11-47.png)
 
 When clicking on a patients card a detailed view is shown.
 # Technology Stack
-![Wiki_Doku](uploads/7a5202830d8a448d6b4651c3afc81de8/Wiki_Doku.png)
+![Bildschirmfoto_vom_2019-12-21_12-43-56](uploads/9dcff5054ce2814870b5983622bbbbc6/Bildschirmfoto_vom_2019-12-21_12-43-56.png)
 ## React with Node Package Manager 6.12.0^
 A very popular Javascript library. It greatly abstracts and simplifies building userinterfaces by allowing the project to be split up into individual components. React was mainly chosen because of it's wide userbase, great support and documentation by Facebook and prior experience building websites with it. Basically React is a very safe bet when it comes to Frontend development.
 
