@@ -39,6 +39,12 @@ Host: 127.0.0.1:8000
     "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6InBhbGxpY2FyZV9hZG1pbiIsImV4cCI6MTU3NjkzOTg5NCwiZW1haWwiOiIifQ.lWuSyVjncXDF_g0Vyi4PPOn5VDXNx5JpUAKAslIZFY4"
 }
 ```
+## Authentication following
+First the web app tries to obtain a token with the entered username and password. If this is successful a session is started and the user can browse the app. Every 30 seconds the token get's refreshed under the condition that the user is active. If the user is idle he will get logged out after 3 minutes of idle time.
+
 
 ## Expiration
-This is set to 10 minutes in settings.py of the base app. TODO: If the page isn't being used for 10 minutes the signature expires and the patient data cannot be accessed anymore for security any privacy reasons. This can be changed in the settings menu of the web app.
+This is set to 10 minutes in settings.py of the base app. If the page isn't being used for 10 minutes the signature expires and the patient data cannot be accessed anymore for security any privacy reasons. TODO: This can be changed in the settings menu of the web app. 
+<br>
+If the page isn't being used it get's reloaded and the user is taken to the public route domain.com/login. domain.com/protected cannot be accessed then. 
+
