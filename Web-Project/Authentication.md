@@ -1,3 +1,5 @@
+![Bildschirmfoto_vom_2019-12-26_16-20-36](uploads/248ca1f722067862c56b8c496226ad30/Bildschirmfoto_vom_2019-12-26_16-20-36.png)
+
 ## JWT
 To ensure optimal security JSON Web Token Authentication is used. These tokens are cryptographically signed and can't be modified once sent from the server. The idea behind them is that they automatically expire after a set time. This ensures security and is used for Single-Sign-On systems for example.
 
