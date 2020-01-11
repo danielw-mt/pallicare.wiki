@@ -1,3 +1,8 @@
+### Permissions
+* CALL_PHONE
+* READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
+* BLUETOOTH, BLUETOOTH_ADMIN, ACCESS_FINE_LOCATION (needed for bluetooth)
+
 ### [Permissions usage]( https://developer.android.com/training/permissions/usage-notes (Last accessed 11.01.20))
 #### Be transparent
 * When you make a permissions request, be clear about what you’re accessing, and why, so users can make informed decisions.
