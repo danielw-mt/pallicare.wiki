@@ -1,7 +1,12 @@
 ### Permissions
 * CALL_PHONE
-* READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
-* BLUETOOTH, BLUETOOTH_ADMIN, ACCESS_FINE_LOCATION (needed for bluetooth)
+* Storage
+** READ_EXTERNAL_STORAGE
+** WRITE_EXTERNAL_STORAGE
+* Bluetooth
+** BLUETOOTH
+** BLUETOOTH_ADMIN
+** ACCESS_FINE_LOCATION 
 
 ### [Permissions usage]( https://developer.android.com/training/permissions/usage-notes (Last accessed 11.01.20))
 #### Be transparent
