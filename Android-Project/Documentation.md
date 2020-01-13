@@ -62,3 +62,18 @@ Permission checks and requests are performed in the Splash Screen (after the ini
 Permission requests are performed subsequently to give the user enough time to read through the explanation, the splash screen is held until the permission requests are completed, the app does not continue to run in the backgound while permissions are requested (which is not actually intended in Android). 
 The app uses Broadcast receivers to do the permission handling consecutively, first permission is requested and the app waits for the result, then a broadcast is sent to mark that the request is completed and if such a broadcast is received the next permission request is triggered. 
 
+# Client server communication
+
+This picture describes the neccessary parts to save and synchronize data between the Android-Applications for Patients and NoK and the doctor's web interface:
+![image](uploads/2a01b65f2326238e1e82786246907d36/image.png)
+
+The follwing table describes the single parts, mentioned within the picture:
+
+| Description | Client Server Communication|
+| ------ | ------ |
+| Primary author | Patrick Höfner |
+| External libraries used | Django, Django REST, React, Room, Retrofit |
+| MariaDB | Relational Database which provides a database-server to save and access the data which is generated and used by the applications |
+| Django Backend | Connection to the database-server, which manages all required operations on the database caused by "GET" and "POST"-requests from client-site.|
+| Django REST Framework | Provides an interface which defines the structure of "GET" and "POST" Requests to communicate with the django Backend. It also offers Serialization to convert "django models" (Database-Tables) into other formats like JSON for sending and using the data within client-applications.|
+| React | Frontend-Framework to present data to the user and to manage user-interaction.|
