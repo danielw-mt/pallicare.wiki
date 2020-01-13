@@ -67,7 +67,7 @@ The app uses Broadcast receivers to do the permission handling consecutively, fi
 This picture describes the neccessary parts to save and synchronize data between the Android-Applications for Patients and NoK and the doctor's web interface:
 ![image](uploads/2a01b65f2326238e1e82786246907d36/image.png)
 
-The follwing table describes the single parts, mentioned within the picture:
+The follwing table describes the single parts, mentioned within the picture. There are also mentioned some useful links regarding to the different parts for further research:
 
 | Description | Client Server Communication|
 | ------ | ------ |
@@ -75,5 +75,8 @@ The follwing table describes the single parts, mentioned within the picture:
 | External libraries used | Django, Django REST, React, Room, Retrofit |
 | MariaDB | Relational Database which provides a database-server to save and access the data which is generated and used by the applications |
 | Django Backend | Connection to the database-server, which manages all required operations on the database caused by "GET" and "POST"-requests from client-site.|
-| Django REST Framework | Provides an interface which defines the structure of "GET" and "POST" Requests to communicate with the django Backend. It also offers Serialization to convert "django models" (Database-Tables) into other formats like JSON for sending and using the data within client-applications.|
+| Django REST Framework | Provides an interface which defines the structure of "GET" and "POST" Requests to communicate with the django Backend. It also offers Serialization methods to convert "django models" (Database-Tables) into other formats like JSON for sending and using the data within client-applications.|
 | React | Frontend-Framework to present data to the user and to manage user-interaction.|
+| Retrofit| Retrofit is a type-safe REST client for Android, Java. The library provides a powerful framework for authenticating and interacting with APIs and sending network requests. This library makes downloading JSON or XML data from a web API fairly straightforward. Once the data is downloaded then it is parsed into a Plain Old Java Object (POJO) which must be defined for each "resource" in the response.<br>- https://guides.codepath.com/android/consuming-apis-with-retrofit
+| Synch Adapter | To synchronize the local- with the server-database we probably need an synch adapter, which manages the operations to synchronize the databases. Maybe the retrofit-libary offers an opportunity. More research required.
+| Room | Local "sqlite"-database which allows to save data on the android device.|
