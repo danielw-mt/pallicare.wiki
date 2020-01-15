@@ -13,9 +13,11 @@ Im Folgenden benötigt die App einige Zugriffsberechtigungen.
 Falls es Ihnen nicht gut gehen sollte, können Sie im Notfall mit Hilfe der App eine Person anrufen, deren Nummer Sie vorher eingespeichert haben. Dafür benötigt die App Ihre Erlaubnis, jemanden anzurufen. Die App verwendet nicht Ihr Telefonbuch.
 
 ### Text STORAGE
-
+Die App erfasst auch Ihre Gesundheitsdaten, damit sie Ihnen Informationen über Ihre Gesundheit geben kann. Zur Speicherung Ihrer Daten benötigen wir Ihre Erlaubnis, dass diese Daten auf Ihrem Handyspeicher gespeichert werden können. 
 
 ### Text BLUETOOTH
+Zur Erfassung Ihrer Gesundheitsdaten benötigt die App Ihre Erlaubnis, Bluetooth auf Ihrem Handy zu verwenden. Ihre Gesundheitsdaten werden unter anderem durch eine Waage zum Messen Ihres Gewichts und Wassergehalts aufgenommen. Die Verbindung zwischen der Waage und der App funktioniert mit Bluetooth. 
+
 
 ### [Permissions usage]( https://developer.android.com/training/permissions/usage-notes (Last accessed 11.01.20))
 #### Be transparent
