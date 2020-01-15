@@ -8,6 +8,15 @@
   * BLUETOOTH_ADMIN
   * ACCESS_FINE_LOCATION 
 
+### Text CALL_PHONE
+Im Folgenden benötigt die App einige Zugriffsberechtigungen. 
+Falls es Ihnen nicht gut gehen sollte, können Sie im Notfall mit Hilfe der App eine Person anrufen, deren Nummer Sie vorher eingespeichert haben. Dafür benötigt die App Ihre Erlaubnis, jemanden anzurufen. Die App verwendet nicht Ihr Telefonbuch.
+
+### Text STORAGE
+
+
+### Text BLUETOOTH
+
 ### [Permissions usage]( https://developer.android.com/training/permissions/usage-notes (Last accessed 11.01.20))
 #### Be transparent
 * When you make a permissions request, be clear about what you’re accessing, and why, so users can make informed decisions.
