@@ -3,6 +3,8 @@
 *  Android Project
     * [Android Version](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Android-Project/Android-Version)
     * [Display biometric and psychometric Data](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Android-Project/Display-biometrical-and-psychometrical-data)
+* Business Research
+   * Market Analysis
 * Certification medical device
 * Database
 * Datasets
