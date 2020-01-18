@@ -1,5 +1,23 @@
 # Meetings with Tobias - Notes
 
+## 2020-01-13 Meeting with Maria "Forschungswerkstatt"
+
+* Palliativ**versorgung** instead of Palliativmedizin
+
+* Ethics commission 
+  * 20th of Jan (or later)
+  * complete design
+  * also questionnaire
+
+* for publication
+  * not publishing twice the same
+  * Congress
+     * submit abstract --> national and international 
+     * naming results in titel 
+  * Abstract not always exactly same title 
+  * name country/region (not in magazine, congress may be possible (study just in Erlangen))
+  * Citation: "Satzung von der FAU" (gute wissenschaftliche Praxis)
+
 ## 2019-12-16
 
 * Publication 
