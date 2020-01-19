@@ -68,3 +68,5 @@ below the image of the db-scheme there is a link provided to download the sql-sc
 
 ![dataScheme_v2](uploads/2a733a1ad923b6883f3cf9873c0d8c80/dataScheme_v2.png)
 [dbSchemeScript_v2.sql](uploads/5adc5f4ed02a2b5354453a1dae1dde28/dbSchemeScript_v2.sql)
+
+Comment by Daniel: should probably add another table in the same way as the measurement tables that includes threasholds for each patient as well as the health_status and midos_status that gets updated whenever a new measurement gets added. Onyl one of these tables should exist per user
