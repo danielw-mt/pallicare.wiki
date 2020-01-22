@@ -1,7 +1,8 @@
 * TODO: https://opus-hshn.bsz-bw.de/frontdoor/deliver/index/docId/64/file/Masterthesis_Constantin_Mueller.pdf
 
 <h1>Market players</h1>
-**For patients**
+
+**For patients** 
 
 ![palliative-apps](uploads/87bda2098c6a6af2fe53293018928193/palliative-apps.PNG)
 
