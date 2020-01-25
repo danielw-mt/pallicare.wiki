@@ -10,28 +10,35 @@
 * allows patients to monitor their pain and includes other features such as several interventions and an educational library
 * AI component analyzes the data to send patients, tailoring educational coaching messages each day
 * evidences strong potential use cases for apps such as this—not just for oncology but many other therapeutic areas
+
 **Alberta**
 * App for palliative care services to manage the patients they need to visit or buy patient specific equipment
+
 **Medisafe Alarm**
-* which can remind to take pills, visualize biometric data but not focused on elderly palliative patients from design and does not allow to assess psychometric data.
+* which can remind to take pills, visualize biometric data but not focused on elderly palliative patients from design and does not allow to assess psychometric data
+
 **PalliDoc (https://www.pallidoc.de/ Stand 25.01.20)**
 * Client-server based software for palliative care (for smartphone and tablet) for care documentation à patient status, services performed at different locations, even if there is temporarily no internet connection
 * Everything at a sight: Team-specific overviews, symptom assessment with progression curves, medicatioand consumption
 * Determination of your approach routes at the push of a button
 * With an innovative data exchange concept that allows the provision of captured patient data to the entire palliative care team while still allowing for Internet-independent reading and capturing of data, PalliDoc® (outpatient, inpatient and hospice) focuses on the cooperation of different professions in the care of patients in palliative care.
+
 **Palliative Care Tools (https://nilswommelsdorf.de/palliative-care-tools/ Stand 25.01.20)**
 * Conversion of opioids with bolus calculation (for pain peaks), calculation of infusions (calculation of dosage, run rate, running time, bolus dispensations and with "drop clicker") and conversion of corticoids in one tool. 
 * Portable in daily work (not only) in palliative and oncological care for doctors and nurses.
+
 **PalliKare (https://play.google.com/store/apps/details?id=org.karunashraya.pallikare&hl=de Stand 25.01.20)**
 * staff working in rural settings and those in hospital and primary care with little or experience in Palliative Care
 * a quick reference to help manage 8 common symptoms and several other problems frequently encountered in practice
 * information pertains largely to the control of physical problems, in Palliative Care, it is vital address these in the context of the emotional, psycho-social, spiritual, and individual needs of the and family, remembering their wishes and financial constraints
+
 **Information / Facts** 
 * Palliative Care Fast Facts
 * Pocketbook of Palliative Medicine 
 * NHS Palliative Care Guidelines
 * Palliative Care ACT
 * Palliative Care (Christian Grothe) → deutschsprachiger Raum 
+
 **Dokumentationshilfen**
 * https://www.dmrz.de/fuer-wen/pflege/palliativpflege-sapv (Stand 25.01.20)
 
