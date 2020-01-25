@@ -2,11 +2,11 @@
 
 ## Apps in palliative care
 
-### General Smartphone Apps in Palliative Care https://www.researchgate.net/publication/260999840_Palliative_medicine_and_smartphones_an_opportunity_for_innovation (Stand 25.01.20)**
+**General Smartphone Apps in Palliative Care https://www.researchgate.net/publication/260999840_Palliative_medicine_and_smartphones_an_opportunity_for_innovation (Stand 25.01.20)**
 * However, so far the availability of apps specific to palliative medicine is limited.
 
-### ePAL (https://www.trialsitenews.com/massachusetts-general-hospitals-smartphone-app-epal-helps-patients-report-cancer-symptoms/ Stand 25.01.20)**
-*the first mobile app to use patient-reported outcomes and artificial intelligence to significantly decrease pain scores and pain-related hospitalizations in patients with cancer-related pain
+**ePAL (https://www.trialsitenews.com/massachusetts-general-hospitals-smartphone-app-epal-helps-patients-report-cancer-symptoms/ Stand 25.01.20)**
+* the first mobile app to use patient-reported outcomes and artificial intelligence to significantly decrease pain scores and pain-related hospitalizations in patients with cancer-related pain
 * allows patients to monitor their pain and includes other features such as several interventions and an educational library
 * AI component analyzes the data to send patients, tailoring educational coaching messages each day
 * evidences strong potential use cases for apps such as this—not just for oncology but many other therapeutic areas
