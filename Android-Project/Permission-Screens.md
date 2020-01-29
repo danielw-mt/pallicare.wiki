@@ -16,7 +16,7 @@ Falls es Ihnen nicht gut gehen sollte, können Sie im Notfall mit Hilfe der App 
 Die App erfasst auch Ihre Gesundheitsdaten, damit sie Ihnen Informationen über Ihre Gesundheit geben kann. Zur Speicherung Ihrer Daten benötigen wir Ihre Erlaubnis, dass diese Daten auf Ihrem Handyspeicher gespeichert werden können. 
 
 ### Text BLUETOOTH
-Zur Erfassung Ihrer Gesundheitsdaten benötigt die App Ihre Erlaubnis, Bluetooth auf Ihrem Handy zu verwenden. Ihre Gesundheitsdaten werden unter anderem durch eine Waage zum Messen Ihres Gewichts und Wassergehalts aufgenommen. Die Verbindung zwischen der Waage und der App funktioniert mit Bluetooth. 
+Zur Erfassung Ihrer Gesundheitsdaten wird die Waage mit Ihrem Smartphone über Bluetooth verbunden. Dafür wird der Zugriff auf Ihren Standort benötigt, damit die Verbindung funktionieren kann.
 
 (TODO: information why location is used is missing -> "The other permission that you must declare is ACCESS_FINE_LOCATION. Your app needs this permission because a Bluetooth scan can be used to gather information about the location of the user. This information may come from the user's own devices, as well as Bluetooth beacons in use at locations such as shops and transit facilities." see [android doku](https://developer.android.com/guide/topics/connectivity/bluetooth#Permissions))  
 (TODO: [there](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ws19-20/palliative-care/wikis/Android-Project/Documentation#permission-handling) is some more information about permission handling, probably most is redundant)  
